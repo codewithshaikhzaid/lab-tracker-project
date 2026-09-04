@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LabTracker — College Laboratory Equipment Management System</title>
+  <meta name="description" content="Centralized campus laboratory equipment tracking, preventive maintenance scheduling, and real-time asset management portal.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-icon">🔬</span>
+        <div class="brand-text">
+          <span class="brand-title">LabTracker</span>
+          <span class="brand-tag">Campus Asset Portal</span>
+        </div>
+      </a>
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="#labs" class="nav-link">Labs</a></li>
+          <li><a href="#equipment" class="nav-link">Equipment</a></li>
+          <li><a href="#maintenance" class="nav-link">Maintenance</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-tag">
+            <span>●</span> Official Campus Resource Management
+          </div>
+          <h1 class="hero-title">College Laboratory Equipment Management System</h1>
+          <p class="hero-description">
+            A unified institutional dashboard designed to streamline laboratory asset tracking, schedule equipment calibrations, record service histories, and ensure student workstations are fully operational.
+          </p>
+          <div class="hero-actions">
+            <a href="#labs" class="btn btn-primary">Explore Labs</a>
+            <a href="#maintenance" class="btn btn-outline">Maintenance Schedule</a>
+          </div>
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <div class="metric-value">5</div>
+              <div class="metric-label">Active Laboratories</div>
+            </div>
+            <div class="metric-item">
+              <div class="metric-value">213</div>
+              <div class="metric-label">Monitored Assets</div>
+            </div>
+            <div class="metric-item">
+              <div class="metric-value">98.4%</div>
+              <div class="metric-label">Operational Uptime</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img
+            src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80"
+            alt="College engineering laboratory workstations and research equipment"
+            width="600"
+            height="400"
+            loading="lazy"
+            class="hero-image"
+          >
+          <div class="hero-floating-card">
+            <div class="status-dot"></div>
+            <div>
+              <div class="floating-text-title">Central Monitoring Active</div>
+              <div class="floating-text-subtitle">All 5 academic departments online</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="labs" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Academic Facilities</span>
+          <h2 class="section-title">Department Laboratories</h2>
+          <p class="section-description">
+            Explore dedicated departmental laboratories equipped with industry-standard hardware, specialized apparatus, and real-time workstation status.
+          </p>
+        </div>
+        <div class="labs-grid">
+          <article class="lab-card lab-card-computer">
+            <div class="lab-card-image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80"
+                alt="Modern computer laboratory workstation cluster"
+                width="400"
+                height="190"
+                loading="lazy"
+                class="lab-card-image"
+              >
+            </div>
+            <div class="lab-card-body">
+              <div class="lab-card-header">
+                <h3 class="lab-card-title">Computer Lab</h3>
+                <span class="badge badge-operational">Operational</span>
+              </div>
+              <p class="lab-card-desc">
+                High-performance developer stations, GPU-accelerated computing nodes, and enterprise networking hardware for systems engineering.
+              </p>
+              <div class="lab-card-footer">
+                <span class="lab-card-count">60 Workstations</span>
+                <a href="computer-lab.html" class="lab-card-link">View Inventory →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="lab-card lab-card-electronics">
+            <div class="lab-card-image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80"
+                alt="Electronics workbench with circuit boards and diagnostic tools"
+                width="400"
+                height="190"
+                loading="lazy"
+                class="lab-card-image"
+              >
+            </div>
+            <div class="lab-card-body">
+              <div class="lab-card-header">
+                <h3 class="lab-card-title">Electronics Lab</h3>
+                <span class="badge badge-operational">Operational</span>
+              </div>
+              <p class="lab-card-desc">
+                Digital storage oscilloscopes, RF signal generators, solder rework stations, and FPGA development kits for circuit prototyping.
+              </p>
+              <div class="lab-card-footer">
+                <span class="lab-card-count">42 Benches</span>
+                <a href="#equipment" class="lab-card-link">View Inventory →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="lab-card lab-card-electrical">
+            <div class="lab-card-image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1581092162384-8987c1d64718?auto=format&fit=crop&w=800&q=80"
+                alt="Electrical machines lab with motors, transformers, and switchboards"
+                width="400"
+                height="190"
+                loading="lazy"
+                class="lab-card-image"
+              >
+            </div>
+            <div class="lab-card-body">
+              <div class="lab-card-header">
+                <h3 class="lab-card-title">Electrical Machines Lab</h3>
+                <span class="badge badge-operational">Operational</span>
+              </div>
+              <p class="lab-card-desc">
+                Three-phase induction motors, synchronized alternator sets, transformer test benches, and power electronic converters.
+              </p>
+              <div class="lab-card-footer">
+                <span class="lab-card-count">28 Test Benches</span>
+                <a href="#equipment" class="lab-card-link">View Inventory →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="lab-card lab-card-physics">
+            <div class="lab-card-image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1507413245164-6160d8298b31?auto=format&fit=crop&w=800&q=80"
+                alt="Physics experiment apparatus with optical bench and laser beams"
+                width="400"
+                height="190"
+                loading="lazy"
+                class="lab-card-image"
+              >
+            </div>
+            <div class="lab-card-body">
+              <div class="lab-card-header">
+                <h3 class="lab-card-title">Physics Lab</h3>
+                <span class="badge badge-operational">Operational</span>
+              </div>
+              <p class="lab-card-desc">
+                He-Ne lasers, diffraction grating assemblies, spectrometer instruments, and Hall effect experimental apparati.
+              </p>
+              <div class="lab-card-footer">
+                <span class="lab-card-count">35 Optical Setups</span>
+                <a href="#equipment" class="lab-card-link">View Inventory →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="lab-card lab-card-chemistry">
+            <div class="lab-card-image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=800&q=80"
+                alt="Chemistry laboratory setup with analytical glassware and balances"
+                width="400"
+                height="190"
+                loading="lazy"
+                class="lab-card-image"
+              >
+            </div>
+            <div class="lab-card-body">
+              <div class="lab-card-header">
+                <h3 class="lab-card-title">Chemistry Lab</h3>
+                <span class="badge badge-operational">Operational</span>
+              </div>
+              <p class="lab-card-desc">
+                UV-Vis spectrophotometers, precision digital balances, digital pH meters, and specialized exhaust chemical fume hoods.
+              </p>
+              <div class="lab-card-footer">
+                <span class="lab-card-count">48 Stations</span>
+                <a href="#equipment" class="lab-card-link">View Inventory →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="equipment" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Featured Assets</span>
+          <h2 class="section-title">Critical Laboratory Equipment</h2>
+          <p class="section-description">
+            Highlighted high-value scientific instrumentation and computing assets actively deployed across campus laboratories.
+          </p>
+        </div>
+        <div class="equipment-grid">
+          <article class="equipment-card">
+            <div class="equipment-image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=800&q=80"
+                alt="High-end computer workstation"
+                width="400"
+                height="180"
+                loading="lazy"
+                class="equipment-image"
+              >
+              <span class="badge badge-operational equipment-card-badge">Operational</span>
+            </div>
+            <div class="equipment-card-body">
+              <h3 class="equipment-name">High-End Workstation</h3>
+              <div class="equipment-location">Computer Lab • Room 304</div>
+              <div class="equipment-specs">
+                Dell Precision 3660 • Intel Core i9-13900K • 64GB DDR5 • NVIDIA RTX A4000
+              </div>
+            </div>
+          </article>
+
+          <article class="equipment-card">
+            <div class="equipment-image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1581092334651-ddf26d9a09d0?auto=format&fit=crop&w=800&q=80"
+                alt="Digital storage oscilloscope measuring waveform signal"
+                width="400"
+                height="180"
+                loading="lazy"
+                class="equipment-image"
+              >
+              <span class="badge badge-operational equipment-card-badge">Operational</span>
+            </div>
+            <div class="equipment-card-body">
+              <h3 class="equipment-name">Digital Storage Oscilloscope</h3>
+              <div class="equipment-location">Electronics Lab • Room 102</div>
+              <div class="equipment-specs">
+                Tektronix TBS2000B • 100 MHz Bandwidth • 2-Channel • 1 GS/s Real-time Sampling
+              </div>
+            </div>
+          </article>
+
+          <article class="equipment-card">
+            <div class="equipment-image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&q=80"
+                alt="Three-phase electrical transformer setup"
+                width="400"
+                height="180"
+                loading="lazy"
+                class="equipment-image"
+              >
+              <span class="badge badge-calibration equipment-card-badge">In Calibration</span>
+            </div>
+            <div class="equipment-card-body">
+              <h3 class="equipment-name">3-Phase Transformer</h3>
+              <div class="equipment-location">Electrical Machines Lab • Room 110</div>
+              <div class="equipment-specs">
+                Kirloskar 5 kVA • 415V/230V Primary/Secondary • 50 Hz Core-Type Trainer
+              </div>
+            </div>
+          </article>
+
+          <article class="equipment-card">
+            <div class="equipment-image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80"
+                alt="High-resolution optical spectrometer instrument"
+                width="400"
+                height="180"
+                loading="lazy"
+                class="equipment-image"
+              >
+              <span class="badge badge-operational equipment-card-badge">Operational</span>
+            </div>
+            <div class="equipment-card-body">
+              <h3 class="equipment-name">Optical Spectrometer</h3>
+              <div class="equipment-location">Physics Lab • Room 205</div>
+              <div class="equipment-specs">
+                Thorlabs CCS200 • 200–1000 nm Spectral Range • High-Speed CCD Sensor
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="maintenance" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Quality &amp; Compliance</span>
+          <h2 class="section-title">Maintenance &amp; Service Registry</h2>
+          <p class="section-description">
+            Audit logs tracking periodic preventive servicing, calibration certification, and hardware repair schedules.
+          </p>
+        </div>
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Asset ID</th>
+                <th>Equipment</th>
+                <th>Laboratory</th>
+                <th>Maintenance Date</th>
+                <th>Service Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="asset-id">LT-CS-042</span></td>
+                <td>Dell Precision 3660 Workstation</td>
+                <td>Computer Lab</td>
+                <td>August 14, 2026</td>
+                <td><span class="badge badge-operational">Operational</span></td>
+              </tr>
+              <tr>
+                <td><span class="asset-id">LT-EC-018</span></td>
+                <td>Tektronix TBS2000B Oscilloscope</td>
+                <td>Electronics Lab</td>
+                <td>August 28, 2026</td>
+                <td><span class="badge badge-operational">Operational</span></td>
+              </tr>
+              <tr>
+                <td><span class="asset-id">LT-EM-009</span></td>
+                <td>Kirloskar 5 kVA 3-Phase Transformer</td>
+                <td>Electrical Machines Lab</td>
+                <td>September 02, 2026</td>
+                <td><span class="badge badge-calibration">In Calibration</span></td>
+              </tr>
+              <tr>
+                <td><span class="asset-id">LT-PH-031</span></td>
+                <td>Thorlabs CCS200 Spectrometer</td>
+                <td>Physics Lab</td>
+                <td>July 30, 2026</td>
+                <td><span class="badge badge-operational">Operational</span></td>
+              </tr>
+              <tr>
+                <td><span class="asset-id">LT-CH-015</span></td>
+                <td>Shimadzu UV-1900i Spectrophotometer</td>
+                <td>Chemistry Lab</td>
+                <td>August 22, 2026</td>
+                <td><span class="badge badge-operational">Operational</span></td>
+              </tr>
+              <tr>
+                <td><span class="asset-id">LT-EM-024</span></td>
+                <td>Siemens 7.5 HP Induction Motor Test Bench</td>
+                <td>Electrical Machines Lab</td>
+                <td>September 18, 2026</td>
+                <td><span class="badge badge-scheduled">Scheduled</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-text">
+            <span class="section-tag">System Overview</span>
+            <h3>Streamlining College Laboratory Governance</h3>
+            <p>
+              LabTracker is an institutional asset management platform created to address equipment downtime, misplaced scientific tools, and delayed maintenance across college laboratories.
+            </p>
+            <p>
+              By maintaining a centralized digital register of hardware specifications, operational statuses, and calibration schedules, the system empowers faculty coordinators and lab assistants to ensure uninterrupted academic practical sessions.
+            </p>
+          </div>
+          <div class="about-card">
+            <div class="about-features">
+              <div class="feature-box">
+                <div class="feature-icon">📊</div>
+                <div class="feature-title">Real-Time Auditing</div>
+                <div class="feature-desc">Monitor workstation readiness and asset health with categorized departmental metrics.</div>
+              </div>
+              <div class="feature-box">
+                <div class="feature-icon">📅</div>
+                <div class="feature-title">Preventive Schedules</div>
+                <div class="feature-desc">Never miss critical manufacturer calibration dates or scheduled electrical inspections.</div>
+              </div>
+              <div class="feature-box">
+                <div class="feature-icon">🏷️</div>
+                <div class="feature-title">Barcode Asset IDs</div>
+                <div class="feature-desc">Standardized university asset codes for quick physical auditing and hardware verification.</div>
+              </div>
+              <div class="feature-box">
+                <div class="feature-icon">🛡️</div>
+                <div class="feature-title">Safety Compliance</div>
+                <div class="feature-desc">Integrated lab safety guidelines and standard operating procedures for student use.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <span class="brand-icon">🔬</span>
+            <span class="footer-brand-text">LabTracker</span>
+          </div>
+          <p class="footer-desc">
+            Centralized laboratory equipment and asset management software engineered for college departments, laboratories, and research centers.
+          </p>
+          <div class="footer-academic-badge">Academic Year 2025–2026</div>
+        </div>
+        <div>
+          <h4 class="footer-heading">Department Portals</h4>
+          <ul class="footer-links">
+            <li><a href="computer-lab.html">Computer Laboratory</a></li>
+            <li><a href="#labs">Electronics Laboratory</a></li>
+            <li><a href="#labs">Electrical Machines Lab</a></li>
+            <li><a href="#labs">Physics Laboratory</a></li>
+            <li><a href="#labs">Chemistry Laboratory</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">System Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Portal Home</a></li>
+            <li><a href="#labs">Laboratories Directory</a></li>
+            <li><a href="#equipment">Featured Instruments</a></li>
+            <li><a href="#maintenance">Maintenance Registry</a></li>
+            <li><a href="#about">About System</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>Department of Engineering &amp; Technology • College Asset Management System</div>
+        <div>&copy; 2026 LabTracker. All rights reserved.</div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

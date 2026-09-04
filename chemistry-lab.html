@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chemistry Lab – LabTracker</title>
+  <meta name="description" content="Detailed inventory, equipment specifications, and safety guidelines for the Engineering Chemistry Laboratory managed by LabTracker." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="lab-detail.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="LabTracker Home">
+        <span class="logo-icon">🔬</span>
+        <span class="logo-text">
+          LabTracker
+          <small class="logo-badge">Campus Edition</small>
+        </span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="index.html"           class="nav-link">Home</a></li>
+          <li><a href="index.html#labs"      class="nav-link active">Labs</a></li>
+          <li><a href="index.html#equipment" class="nav-link">Equipment</a></li>
+          <li><a href="index.html#maintenance" class="nav-link">Maintenance</a></li>
+          <li><a href="index.html#about"     class="nav-link">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <div class="container">
+      <ol class="breadcrumb-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#labs">Labs</a></li>
+        <li><span class="breadcrumb-current">Chemistry Lab</span></li>
+      </ol>
+    </div>
+  </nav>
+
+  <div class="lab-banner">
+    <div class="container lab-banner-inner">
+
+      <div class="lab-banner-identity">
+        <div class="lab-banner-icon">⚗️</div>
+        <h1 class="lab-banner-title">Engineering Chemistry Laboratory</h1>
+        <p class="lab-banner-subtitle">Department of Applied Sciences — Block A, Ground Floor</p>
+        <div class="lab-banner-meta">
+          <div class="lab-meta-item">
+            <span class="lab-meta-label">Room Number</span>
+            <span>A-001 (Chemistry Wing)</span>
+          </div>
+          <div class="lab-meta-item">
+            <span class="lab-meta-label">Faculty In-Charge</span>
+            <span>Dr. Kavitha Rajan, Ph.D (Analytical Chemistry)</span>
+          </div>
+          <div class="lab-meta-item">
+            <span class="lab-meta-label">Lab Assistant</span>
+            <span>Mrs. Geetha Lakshmi — ext. 1101</span>
+          </div>
+          <div class="lab-meta-item">
+            <span class="lab-meta-label">Operating Hours</span>
+            <span>Mon – Sat, 08:00 AM – 05:00 PM</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="lab-stats-bar" role="region" aria-label="Lab statistics">
+        <div class="lab-stat-card">
+          <div class="lab-stat-card-icon">⚗️</div>
+          <div>
+            <div class="lab-stat-card-value">42</div>
+            <div class="lab-stat-card-label">Total Units</div>
+          </div>
+        </div>
+        <div class="lab-stat-card stat-active">
+          <div class="lab-stat-card-icon">✅</div>
+          <div>
+            <div class="lab-stat-card-value">39</div>
+            <div class="lab-stat-card-label">Operational</div>
+          </div>
+        </div>
+        <div class="lab-stat-card stat-service">
+          <div class="lab-stat-card-icon">🔧</div>
+          <div>
+            <div class="lab-stat-card-value">3</div>
+            <div class="lab-stat-card-label">Under Service</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <main>
+
+    <section class="page-section" aria-labelledby="inventory-heading">
+      <div class="container">
+
+        <div class="page-section-header">
+          <span class="page-section-icon">📋</span>
+          <h2 id="inventory-heading">Detailed Equipment Inventory</h2>
+        </div>
+
+        <div class="table-wrapper">
+          <table class="inventory-table" aria-label="Chemistry lab equipment inventory">
+            <thead>
+              <tr>
+                <th scope="col">Asset Tag</th>
+                <th scope="col">Equipment Name</th>
+                <th scope="col">Configuration / Specs</th>
+                <th scope="col">Qty</th>
+                <th scope="col">Working Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="asset-tag">CHL-BAL-001/008</span></td>
+                <td>Shimadzu ATX224 Analytical Balance</td>
+                <td>220 g capacity, 0.0001 g (0.1 mg) readability, internal auto-calibration, ionizer, RS-232 output, glass draft shield</td>
+                <td>8</td>
+                <td><span class="badge badge-amber">7 Operational, 1 Service</span></td>
+              </tr>
+              <tr>
+                <td><span class="asset-tag">CHL-CTF-001/004</span></td>
+                <td>Remi R-24 Refrigerated Centrifuge</td>
+                <td>Maximum 20,000 RPM, −20°C to +40°C range, 24-place fixed-angle rotor, digital display, imbalance auto-shutoff</td>
+                <td>4</td>
+                <td><span class="badge badge-green">Operational</span></td>
+              </tr>
+              <tr>
+                <td><span class="asset-tag">CHL-PHM-001/010</span></td>
+                <td>Eutech Instruments pH 700 Meter</td>
+                <td>0.00 – 14.00 pH range, ±0.002 pH accuracy, automatic temperature compensation (ATC), BNC electrode port, waterproof</td>
+                <td>10</td>
+                <td><span class="badge badge-green">Operational</span></td>
+              </tr>
+              <tr>
+                <td><span class="asset-tag">CHL-HPM-001/008</span></td>
+                <td>REMI C-24BL Hot Plate with Magnetic Stirrer</td>
+                <td>200°C max surface temp, 0–1500 RPM stirring speed, ceramic-coated aluminium plate, separate stirrer/heater controls</td>
+                <td>8</td>
+                <td><span class="badge badge-amber">6 Operational, 2 Service</span></td>
+              </tr>
+              <tr>
+                <td><span class="asset-tag">CHL-DST-001/002</span></td>
+                <td>All-Glass Distillation Setup (Borosilicate)</td>
+                <td>1 L round-bottom flask, Liebig condenser (300 mm), vacuum adapter, graduated receiving flask, adjustable heating mantle</td>
+                <td>2</td>
+                <td><span class="badge badge-green">Operational</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="page-section-alt" aria-labelledby="guidelines-heading">
+      <div class="container">
+
+        <div class="page-section-header">
+          <span class="page-section-icon">📌</span>
+          <h2 id="guidelines-heading">Lab Guidelines &amp; Safety Protocols</h2>
+        </div>
+
+        <div class="guidelines-grid">
+
+          <div class="guideline-card rule-danger">
+            <div class="guideline-card-header">
+              <span class="guideline-icon">🥽</span>
+              <h3 class="guideline-card-title">Mandatory Protective Equipment</h3>
+            </div>
+            <p>Safety goggles, a laboratory coat, and nitrile gloves must be worn at all times while inside the chemistry laboratory. Open-toed footwear is strictly prohibited. Long hair must be tied back. These requirements are non-negotiable — entry will be refused to any student not wearing proper PPE.</p>
+          </div>
+
+          <div class="guideline-card rule-caution">
+            <div class="guideline-card-header">
+              <span class="guideline-icon">🧪</span>
+              <h3 class="guideline-card-title">Chemical Handling &amp; Disposal</h3>
+            </div>
+            <p>All chemicals must be used in quantities specified in the practical manual. Never pour unused chemicals back into stock bottles to prevent contamination. Acid and alkali waste must be disposed of in the designated neutralization sink only — not in the general drain. Consult the MSDS sheet posted near each reagent shelf before handling any unfamiliar substance.</p>
+          </div>
+
+          <div class="guideline-card rule-info">
+            <div class="guideline-card-header">
+              <span class="guideline-icon">⚖️</span>
+              <h3 class="guideline-card-title">Analytical Balance Usage</h3>
+            </div>
+            <p>The analytical balance chamber must be clean and free of chemical residue before use. Never place hot objects, wet containers, or corrosive chemicals directly on the pan — use weighing paper or boats. Press the tare button to zero the display before each weighing. Always close the draft shield doors before taking a reading to prevent air current errors.</p>
+          </div>
+
+          <div class="guideline-card rule-danger">
+            <div class="guideline-card-header">
+              <span class="guideline-icon">🔥</span>
+              <h3 class="guideline-card-title">Heating Safety</h3>
+            </div>
+            <p>When heating liquids in glassware, always use a boiling chip or magnetic stirring to prevent bumping. Never heat a sealed or completely closed vessel. Point the mouth of any flask or test tube away from yourself and others when heating. Hot glassware looks identical to cold — always use heat-resistant tongs or insulated gloves when handling heated equipment.</p>
+          </div>
+
+          <div class="guideline-card rule-caution">
+            <div class="guideline-card-header">
+              <span class="guideline-icon">🏥</span>
+              <h3 class="guideline-card-title">Chemical Spill &amp; Accident Response</h3>
+            </div>
+            <p>In case of a chemical spill on skin, immediately flush with large amounts of water for a minimum of 15 minutes using the emergency eyewash station or safety shower located at the lab exit. Remove contaminated clothing while rinsing. Notify the faculty in-charge immediately after flushing. For acid spills on the bench, apply sodium bicarbonate solution provided in the red spill kit.</p>
+          </div>
+
+          <div class="guideline-card rule-info">
+            <div class="guideline-card-header">
+              <span class="guideline-icon">🚪</span>
+              <h3 class="guideline-card-title">End-of-Session Procedures</h3>
+            </div>
+            <p>Before leaving the lab, all Bunsen burners and hot plates must be switched off and confirmed cool. All chemical reagent bottles must be capped and returned to their designated shelves. Wash hands thoroughly with soap for a minimum of 20 seconds before exiting. The last bench to leave must confirm with the lab assistant that all gas taps and electrical switches are in the OFF position.</p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">🔬 LabTracker</span>
+        <p class="footer-tagline">Centralizing lab asset management for the modern campus.</p>
+      </div>
+      <nav aria-label="Footer navigation" class="footer-nav">
+        <h3 class="footer-nav-title">Quick Links</h3>
+        <ul class="footer-nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#labs">Labs</a></li>
+          <li><a href="index.html#equipment">Equipment</a></li>
+          <li><a href="index.html#maintenance">Maintenance</a></li>
+          <li><a href="index.html#about">About</a></li>
+        </ul>
+      </nav>
+      <address class="footer-info">
+        <h3 class="footer-nav-title">Department</h3>
+        <p>Department of Computer Science &amp; Engineering</p>
+        <p>Faculty of Engineering &amp; Technology</p>
+        <p>Academic Year: 2025 – 2026</p>
+      </address>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p class="footer-disclaimer">Developed for Academic Web Development Lab – 2026 &nbsp;|&nbsp; This is a student project and not a production system.</p>
+        <p class="footer-copy">&copy; 2026 Department of CS&amp;E. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
