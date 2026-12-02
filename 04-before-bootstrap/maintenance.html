@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maintenance - LabTracker | MGM College of Engineering, Nanded</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="maintenance.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="header-wrap">
+            <div class="nav-left">
+                <a href="index.html">
+                    <div class="logo-box">
+                        <img src="mgm-logo.png" alt="MGM College Logo" class="mgm-official-logo">
+                    </div>
+                    <div class="nav-brand">
+                        <span class="nav-brand-title">LabTracker</span>
+                        <span class="nav-brand-sub">MGM's College of Engineering, Nanded - CSE Dept.</span>
+                    </div>
+                </a>
+            </div>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+            <nav id="main-nav">
+                <a href="index.html">Labs</a>
+                <a href="maintenance.html" class="active">Maintenance</a>
+                <a href="about.html">About</a>
+                <a href="login.html">Login</a>
+                <a href="signup.html">Signup</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="subpage-hero">
+            <div class="subpage-hero-inner">
+                <div class="subpage-hero-left">
+                    <p class="subpage-page-tag">CSE Department &bull; Lab Maintenance</p>
+                    <h1 class="subpage-title">Maintenance Records</h1>
+                    <p class="subpage-subtitle">View and log all equipment issues across the CSE computer labs. Lab staff can add new issues and mark them as done.</p>
+                </div>
+                <div class="subpage-hero-right">
+                    <button class="btn btn-green btn-small" onclick="window.print()">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+                        Print Report
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <div class="page-container">
+
+            <div class="maintenance-stats-bar">
+                <div class="m-stat-item">
+                    <span class="m-stat-label">Total Issues Logged</span>
+                    <span class="m-stat-value" id="stat-total">4</span>
+                </div>
+                <div class="m-stat-item">
+                    <span class="m-stat-label">Resolved</span>
+                    <span class="m-stat-value ok" id="stat-done">2</span>
+                </div>
+                <div class="m-stat-item">
+                    <span class="m-stat-label">Pending</span>
+                    <span class="m-stat-value pending" id="stat-pending">2</span>
+                </div>
+                <div class="m-stat-item">
+                    <span class="m-stat-label">High Priority</span>
+                    <span class="m-stat-value high" id="stat-high">2</span>
+                </div>
+            </div>
+
+            <div class="content-row">
+
+                <div class="card-box table-box">
+                    <div class="card-box-header">
+                        <h3>
+                            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>
+                            Equipment Issue Log
+                        </h3>
+                    </div>
+
+                    <div class="registry-toolbar">
+                        <input type="text" class="toolbar-search" id="search-input" placeholder="Search by PC number, issue, or keyword...">
+                        <select class="toolbar-filter" id="filter-lab">
+                            <option value="">All Labs</option>
+                            <option value="CSE Lab 1">CSE Lab 1</option>
+                            <option value="CSE Lab 2">CSE Lab 2</option>
+                            <option value="CSE Lab 3">CSE Lab 3</option>
+                            <option value="CSE Lab 4">CSE Lab 4</option>
+                        </select>
+                        <select class="toolbar-filter" id="filter-priority">
+                            <option value="">All Priority</option>
+                            <option value="Normal">Normal</option>
+                            <option value="High">High</option>
+                        </select>
+                        <select class="toolbar-filter" id="filter-status">
+                            <option value="">All Status</option>
+                            <option value="Completed">Completed</option>
+                            <option value="Pending">Pending</option>
+                        </select>
+                    </div>
+
+                    <div class="table-content">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>#</th>
+                                    <th>Lab</th>
+                                    <th>System</th>
+                                    <th>Issue Description</th>
+                                    <th>Date</th>
+                                    <th>Priority</th>
+                                    <th>Status</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody id="table-body">
+                                <tr>
+                                    <td>1</td>
+                                    <td>CSE Lab 1</td>
+                                    <td>PC-04</td>
+                                    <td>RAM Upgrade (4GB to 8GB)</td>
+                                    <td>10-Oct-2025</td>
+                                    <td><span class="badge-normal">Normal</span></td>
+                                    <td id="s1"><span class="badge-done">Completed</span></td>
+                                    <td><button class="btn btn-amber btn-small" onclick="toggle(1)">Mark Done / Undo</button></td>
+                                </tr>
+                                <tr>
+                                    <td>2</td>
+                                    <td>CSE Lab 2</td>
+                                    <td>PC-18</td>
+                                    <td>OS Re-installation (Windows 10)</td>
+                                    <td>12-Oct-2025</td>
+                                    <td><span class="badge-normal">Normal</span></td>
+                                    <td id="s2"><span class="badge-pending">Pending</span></td>
+                                    <td><button class="btn btn-amber btn-small" onclick="toggle(2)">Mark Done / Undo</button></td>
+                                </tr>
+                                <tr>
+                                    <td>3</td>
+                                    <td>CSE Lab 3</td>
+                                    <td>PC-09</td>
+                                    <td>SMPS Power Supply Replacement</td>
+                                    <td>14-Oct-2025</td>
+                                    <td><span class="badge-critical">High</span></td>
+                                    <td id="s3"><span class="badge-done">Completed</span></td>
+                                    <td><button class="btn btn-amber btn-small" onclick="toggle(3)">Mark Done / Undo</button></td>
+                                </tr>
+                                <tr>
+                                    <td>4</td>
+                                    <td>CSE Lab 4</td>
+                                    <td>PC-22</td>
+                                    <td>LAN Cable Replacement</td>
+                                    <td>15-Oct-2025</td>
+                                    <td><span class="badge-critical">High</span></td>
+                                    <td id="s4"><span class="badge-pending">Pending</span></td>
+                                    <td><button class="btn btn-amber btn-small" onclick="toggle(4)">Mark Done / Undo</button></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="table-footer">
+                        <span class="record-count" id="record-count">4 records</span>
+                    </div>
+                </div>
+
+                <div class="card-box form-box">
+                    <div class="card-box-header">
+                        <h3>
+                            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path></svg>
+                            Log New Issue
+                        </h3>
+                    </div>
+
+                    <div class="form-inner">
+                        <div id="form-msg"></div>
+
+                        <form id="issue-form">
+                            <div class="form-group">
+                                <label for="lab-select">Select Lab</label>
+                                <select id="lab-select">
+                                    <option value="">-- Select Lab --</option>
+                                    <option>CSE Lab 1</option>
+                                    <option>CSE Lab 2</option>
+                                    <option>CSE Lab 3</option>
+                                    <option>CSE Lab 4</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="sys-no">System / PC Number</label>
+                                <input type="text" id="sys-no" placeholder="e.g. PC-12">
+                            </div>
+                            <div class="form-group">
+                                <label for="issue-text">Problem Description</label>
+                                <input type="text" id="issue-text" placeholder="e.g. Monitor not turning on">
+                            </div>
+                            <div class="form-group">
+                                <label for="issue-date">Date</label>
+                                <input type="date" id="issue-date">
+                            </div>
+                            <div class="form-group">
+                                <label for="priority">Priority</label>
+                                <select id="priority">
+                                    <option value="Normal">Normal</option>
+                                    <option value="High">High</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="reporter">Your Name</label>
+                                <input type="text" id="reporter" placeholder="Staff member name">
+                            </div>
+                            <button type="submit" class="btn btn-full">Add to Records</button>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>MGM's College of Engineering, Nanded &bull; CSE Dept. &bull; LabTracker &bull; By Shaikh Abbu Zaid (311) &amp; Sarvesh Shinde (307)</p>
+    </footer>
+
+    <script>
+        var nextRow = 5;
+
+        document.getElementById("issue-date").value = new Date().toISOString().split("T")[0];
+
+        var urlParams = new URLSearchParams(window.location.search);
+        var labParam = urlParams.get("lab");
+        if (labParam) {
+            document.getElementById("filter-lab").value = labParam;
+            document.getElementById("lab-select").value = labParam;
+        }
+
+        function formatIssueDate(dateStr) {
+            var parts = dateStr.split("-");
+            if (parts.length !== 3) return dateStr;
+            var months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+            var m = months[parseInt(parts[1], 10) - 1] || parts[1];
+            return parts[2] + "-" + m + "-" + parts[0];
+        }
+
+        function toggle(id) {
+            var cell = document.getElementById("s" + id);
+            if (cell.textContent.trim() === "Pending") {
+                cell.innerHTML = "<span class='badge-done'>Completed</span>";
+            } else {
+                cell.innerHTML = "<span class='badge-pending'>Pending</span>";
+            }
+            applyFilters();
+        }
+
+        document.getElementById("issue-form").addEventListener("submit", function (e) {
+            e.preventDefault();
+            var lab = document.getElementById("lab-select").value;
+            var sys = document.getElementById("sys-no").value.trim();
+            var issue = document.getElementById("issue-text").value.trim();
+            var date = document.getElementById("issue-date").value;
+            var priority = document.getElementById("priority").value;
+            var name = document.getElementById("reporter").value.trim();
+            var msg = document.getElementById("form-msg");
+
+            if (!lab || !sys || !issue || !date || !name) {
+                msg.innerHTML = "<div class='msg-box msg-error'>Please fill in all fields.</div>";
+                return;
+            }
+
+            var n = nextRow++;
+            var tr = document.createElement("tr");
+
+            var tdNum = document.createElement("td");
+            tdNum.textContent = n;
+            var tdLab = document.createElement("td");
+            tdLab.textContent = lab;
+            var tdSys = document.createElement("td");
+            tdSys.textContent = sys;
+            var tdIssue = document.createElement("td");
+            tdIssue.textContent = issue;
+            var tdDate = document.createElement("td");
+            tdDate.textContent = formatIssueDate(date);
+
+            var tdPriority = document.createElement("td");
+            var priSpan = document.createElement("span");
+            priSpan.className = priority === "High" ? "badge-critical" : "badge-normal";
+            priSpan.textContent = priority;
+            tdPriority.appendChild(priSpan);
+
+            var tdStatus = document.createElement("td");
+            tdStatus.id = "s" + n;
+            var stSpan = document.createElement("span");
+            stSpan.className = "badge-pending";
+            stSpan.textContent = "Pending";
+            tdStatus.appendChild(stSpan);
+
+            var tdAction = document.createElement("td");
+            var btn = document.createElement("button");
+            btn.type = "button";
+            btn.className = "btn btn-amber btn-small";
+            btn.textContent = "Mark Done / Undo";
+            btn.onclick = function () { toggle(n); };
+            tdAction.appendChild(btn);
+
+            tr.appendChild(tdNum);
+            tr.appendChild(tdLab);
+            tr.appendChild(tdSys);
+            tr.appendChild(tdIssue);
+            tr.appendChild(tdDate);
+            tr.appendChild(tdPriority);
+            tr.appendChild(tdStatus);
+            tr.appendChild(tdAction);
+
+            document.getElementById("table-body").appendChild(tr);
+
+            msg.innerHTML = "<div class='msg-box msg-success'>Issue added successfully.</div>";
+            document.getElementById("issue-form").reset();
+            document.getElementById("issue-date").value = new Date().toISOString().split("T")[0];
+            applyFilters();
+        });
+
+        function updateRecordCount() {
+            var rows = document.getElementById("table-body").querySelectorAll("tr");
+            var visible = 0;
+            var done = 0;
+            var pending = 0;
+            var high = 0;
+
+            rows.forEach(function(row) {
+                var cells = row.querySelectorAll("td");
+                if (cells.length === 0) return;
+                if (row.style.display !== "none") visible++;
+
+                var priority = cells[5] ? cells[5].textContent.trim() : "";
+                var status = cells[6] ? cells[6].textContent.trim() : "";
+
+                if (status === "Completed") done++;
+                if (status === "Pending") pending++;
+                if (priority === "High") high++;
+            });
+
+            var countEl = document.getElementById("record-count");
+            if (countEl) countEl.textContent = visible + " records";
+
+            var statTotal = document.getElementById("stat-total");
+            var statDone = document.getElementById("stat-done");
+            var statPending = document.getElementById("stat-pending");
+            var statHigh = document.getElementById("stat-high");
+
+            if (statTotal) statTotal.textContent = rows.length;
+            if (statDone) statDone.textContent = done;
+            if (statPending) statPending.textContent = pending;
+            if (statHigh) statHigh.textContent = high;
+        }
+
+        function applyFilters() {
+            var searchVal = document.getElementById("search-input").value.toLowerCase();
+            var labVal = document.getElementById("filter-lab").value;
+            var priorityVal = document.getElementById("filter-priority").value;
+            var statusVal = document.getElementById("filter-status").value;
+            var rows = document.getElementById("table-body").querySelectorAll("tr");
+
+            rows.forEach(function(row) {
+                var cells = row.querySelectorAll("td");
+                if (cells.length === 0) return;
+
+                var text = row.textContent.toLowerCase();
+                var lab = cells[1] ? cells[1].textContent.trim() : "";
+                var priority = cells[5] ? cells[5].textContent.trim() : "";
+                var status = cells[6] ? cells[6].textContent.trim() : "";
+
+                var matchSearch = !searchVal || text.indexOf(searchVal) !== -1;
+                var matchLab = !labVal || lab === labVal;
+                var matchPriority = !priorityVal || priority === priorityVal;
+                var matchStatus = !statusVal || status === statusVal;
+
+                row.style.display = (matchSearch && matchLab && matchPriority && matchStatus) ? "" : "none";
+            });
+
+            updateRecordCount();
+        }
+
+        document.getElementById("search-input").addEventListener("input", applyFilters);
+        document.getElementById("filter-lab").addEventListener("change", applyFilters);
+        document.getElementById("filter-priority").addEventListener("change", applyFilters);
+        document.getElementById("filter-status").addEventListener("change", applyFilters);
+
+        var menuBtn = document.getElementById('mobile-menu-btn');
+        var mainNav = document.getElementById('main-nav');
+        if (menuBtn && mainNav) {
+            menuBtn.addEventListener('click', function() {
+                mainNav.classList.toggle('nav-open');
+            });
+            mainNav.querySelectorAll('a').forEach(function(link) {
+                link.addEventListener('click', function() {
+                    mainNav.classList.remove('nav-open');
+                });
+            });
+        }
+
+        applyFilters();
+    </script>
+
+</body>
+
+</html>

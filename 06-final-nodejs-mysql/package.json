@@ -1,0 +1,16 @@
+{
+  "name": "labtracker",
+  "version": "1.0.0",
+  "description": "Computer Lab Management System for MGM College of Engineering, Nanded",
+  "author": "Shaikh Abbu Zaid (311) & Sarvesh Shinde (307)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "mysql2": "^3.11.3"
+  }
+}

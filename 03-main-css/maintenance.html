@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab Maintenance - Centralized Lab Management System</title>
+    <link rel="stylesheet" href="maintenance.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <div class="top">
+                <p>MGM's College of Engineering, Nanded</p>
+                <p>Department of Computer Science & Engineering</p>
+            </div>
+
+            <div class="header-wrap">
+                <div class="header">
+                    <div class="logo">
+                        <div class="logo-box">MGM</div>
+                        <div>
+                            <h2>Centralized Lab Management System</h2>
+                            <p>Academic Year 2025–2026</p>
+                        </div>
+                    </div>
+
+                    <nav>
+                        <a href="index.html">Labs</a>
+                        <a href="maintenance.html" class="active">Maintenance</a>
+                        <a href="about.html">About</a>
+                        <a href="login.html">Login</a>
+                        <a href="signup.html">Signup</a>
+                    </nav>
+                </div>
+            </div>
+        </header>
+
+        <main>
+
+            <section class="page-section" id="report-maintenance">
+                <h1 class="page-title">Laboratory Maintenance Registry</h1>
+                <p class="page-subtitle">Centralized incident logging, hardware diagnostics, and preventive service tracker</p>
+
+                <div class="kpi-row">
+                    <div class="kpi-card">
+                        <div class="kpi-num">148</div>
+                        <div class="kpi-label">Total Tickets Logged</div>
+                    </div>
+                    <div class="kpi-card">
+                        <div class="kpi-num">139</div>
+                        <div class="kpi-label">Successfully Resolved</div>
+                    </div>
+                    <div class="kpi-card">
+                        <div class="kpi-num">7</div>
+                        <div class="kpi-label">In Progress</div>
+                    </div>
+                    <div class="kpi-card urgent">
+                        <div class="kpi-num">2</div>
+                        <div class="kpi-label">Critical Pending Parts</div>
+                    </div>
+                </div>
+
+                <div class="content-row">
+                    <div class="card-box form-box">
+                        <h3>Report Hardware / Software Malfunction</h3>
+                        <form>
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="lab-select">Target Laboratory</label>
+                                    <select id="lab-select">
+                                        <option>CSE Lab 1 - Programming</option>
+                                        <option>CSE Lab 2 - Web Technology</option>
+                                        <option>CSE Lab 3 - DBMS Lab</option>
+                                        <option>CSE Lab 4 - Networks Lab</option>
+                                        <option>CSE Lab 5 - AI & GPU Cluster</option>
+                                        <option>CSE Lab 6 - Project Lab</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="sys-no">Workstation / Terminal ID</label>
+                                    <input type="text" id="sys-no" placeholder="e.g. PC-14 or SVR-02" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="fault-category">Fault Category</label>
+                                    <select id="fault-category">
+                                        <option>RAM / Memory Beep</option>
+                                        <option>Display / Monitor No Signal</option>
+                                        <option>SMPS / Power Supply Failure</option>
+                                        <option>Network RJ45 / No Internet</option>
+                                        <option>OS Boot / Kernel Panic</option>
+                                        <option>Software / IDE Crash</option>
+                                        <option>Keyboard / Mouse Fault</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="priority-level">Urgency Level</label>
+                                    <select id="priority-level">
+                                        <option>Normal (Routine inspection)</option>
+                                        <option>Medium (Classroom in use)</option>
+                                        <option>High (Exam Terminal Needed)</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group full">
+                                    <label for="reporter-name">Reported By (Name & ID)</label>
+                                    <input type="text" id="reporter-name" placeholder="Student PRN or Faculty ID" required>
+                                </div>
+
+                                <div class="form-group full">
+                                    <label for="issue-text">Issue Description & Symptoms</label>
+                                    <textarea id="issue-text" placeholder="Detail the fault symptoms, error codes, or beeps noticed..."></textarea>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-full">Log Maintenance Ticket</button>
+                        </form>
+                    </div>
+
+                    <div class="card-box info-box">
+                        <div>
+                            <h3>Inspection & Dispatch Policy</h3>
+                            <ul>
+                                <li>Tickets submitted during practical hours are attended by the floor technician within 30 minutes.</li>
+                                <li>In the event of hardware replacement (RAM, SSD, SMPS), defective parts are transferred to the departmental scrap audit bin.</li>
+                                <li>Never open CPU cabinets or break manufacturer warranty seals on lab workstations yourself.</li>
+                                <li>For sudden sparks, burning smell, or electrical tripping, use the Emergency Power Cutoff switch immediately.</li>
+                            </ul>
+                        </div>
+
+                        <div class="info-alert">
+                            <strong>Immediate Helpdesk Hotline:</strong><br>
+                            Room 205 (CSE Lab In-Charge Desk)<br>
+                            Campus Intercom Ext: <strong>210 / 212</strong>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="page-section" id="registry-table">
+                <div class="section-header">
+                    <h2>Recent Incident & Service Log Book</h2>
+                    <p>Official chronological service register of departmental computing systems</p>
+                </div>
+
+                <div class="card-box">
+                    <h3>Active & Recent Maintenance Records (Academic Year 2025–26)</h3>
+
+                    <div class="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Ticket ID</th>
+                                    <th>Lab Name</th>
+                                    <th>System ID</th>
+                                    <th>Fault Description</th>
+                                    <th>Reported By</th>
+                                    <th>Date</th>
+                                    <th>Priority</th>
+                                    <th>Status</th>
+                                    <th>Technician Remarks</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>#TKT-1048</strong></td>
+                                    <td>CSE Lab 1</td>
+                                    <td>PC-04</td>
+                                    <td>DDR4 8GB RAM Slot Upgrade</td>
+                                    <td>Prof. S. R. Patil</td>
+                                    <td>18-Sep-2026</td>
+                                    <td><span class="badge-med">Medium</span></td>
+                                    <td><span class="badge-done">Completed</span></td>
+                                    <td>Dual-channel 16GB verified</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>#TKT-1049</strong></td>
+                                    <td>CSE Lab 2</td>
+                                    <td>PC-18</td>
+                                    <td>Dual-boot Ubuntu 24.04 GRUB recovery</td>
+                                    <td>Omkar S. (Student)</td>
+                                    <td>19-Sep-2026</td>
+                                    <td><span class="badge-med">Medium</span></td>
+                                    <td><span class="badge-progress">In Progress</span></td>
+                                    <td>EFI partition rebuild in progress</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>#TKT-1050</strong></td>
+                                    <td>CSE Lab 3</td>
+                                    <td>PC-09</td>
+                                    <td>SMPS 550W Power Supply surge damage</td>
+                                    <td>Dr. M. V. Joshi</td>
+                                    <td>19-Sep-2026</td>
+                                    <td><span class="badge-high">High</span></td>
+                                    <td><span class="badge-done">Completed</span></td>
+                                    <td>Replaced with new 650W unit</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>#TKT-1051</strong></td>
+                                    <td>CSE Lab 2</td>
+                                    <td>PC-22</td>
+                                    <td>Cat6 patch cable clip broken</td>
+                                    <td>Lab Attendant</td>
+                                    <td>20-Sep-2026</td>
+                                    <td><span class="badge-low">Low</span></td>
+                                    <td><span class="badge-done">Completed</span></td>
+                                    <td>Re-crimped RJ45 connector</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>#TKT-1052</strong></td>
+                                    <td>CSE Lab 5</td>
+                                    <td>GPU-WS-02</td>
+                                    <td>NVIDIA RTX 4080 driver kernel panic</td>
+                                    <td>Dr. R. N. Kulkarni</td>
+                                    <td>20-Sep-2026</td>
+                                    <td><span class="badge-high">High</span></td>
+                                    <td><span class="badge-progress">In Progress</span></td>
+                                    <td>CUDA 12.4 toolkit reinstalled</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>#TKT-1053</strong></td>
+                                    <td>CSE Lab 4</td>
+                                    <td>PC-31</td>
+                                    <td>Cisco Packet Tracer simulation crash</td>
+                                    <td>Prof. P. B. Deshmukh</td>
+                                    <td>21-Sep-2026</td>
+                                    <td><span class="badge-low">Low</span></td>
+                                    <td><span class="badge-done">Completed</span></td>
+                                    <td>Updated to version 8.2.1</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>#TKT-1054</strong></td>
+                                    <td>CSE Lab 3</td>
+                                    <td>PC-14</td>
+                                    <td>Oracle Listener 1521 connection refused</td>
+                                    <td>Pranav K. (Student)</td>
+                                    <td>21-Sep-2026</td>
+                                    <td><span class="badge-med">Medium</span></td>
+                                    <td><span class="badge-done">Completed</span></td>
+                                    <td>Restarted oracle service & tnsnames</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>#TKT-1055</strong></td>
+                                    <td>CSE Lab 1</td>
+                                    <td>PC-29</td>
+                                    <td>Keyboard spacebar mechanical switch stuck</td>
+                                    <td>Neha M. (Student)</td>
+                                    <td>21-Sep-2026</td>
+                                    <td><span class="badge-low">Low</span></td>
+                                    <td><span class="badge-pending">Pending</span></td>
+                                    <td>Replacement keyboard requisitioned</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>#TKT-1056</strong></td>
+                                    <td>CSE Lab 6</td>
+                                    <td>SVR-01</td>
+                                    <td>RAID 1 secondary drive degraded SMART warning</td>
+                                    <td>Er. V. G. Kadam</td>
+                                    <td>21-Sep-2026</td>
+                                    <td><span class="badge-high">High</span></td>
+                                    <td><span class="badge-urgent">Critical Pending</span></td>
+                                    <td>Awaiting 2TB Seagate IronWolf drive</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>#TKT-1057</strong></td>
+                                    <td>CSE Lab 4</td>
+                                    <td>PC-11</td>
+                                    <td>CMOS battery discharged, BIOS clock reset</td>
+                                    <td>Lab Assistant</td>
+                                    <td>21-Sep-2026</td>
+                                    <td><span class="badge-low">Low</span></td>
+                                    <td><span class="badge-done">Completed</span></td>
+                                    <td>CR2032 battery replaced</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <section class="page-section" id="preventive-schedule">
+                <div class="section-header">
+                    <h2>Preventive Maintenance Protocols</h2>
+                    <p>Routine maintenance calendars ensuring zero disruption during academic sessions</p>
+                </div>
+
+                <div class="schedule-grid">
+                    <div class="schedule-card">
+                        <h3>Weekly Inspections</h3>
+                        <ul>
+                            <li><strong>Air Blower Cleaning:</strong> Dust removal from CPU front intake mesh and PSU exhaust fans.</li>
+                            <li><strong>Peripheral Check:</strong> Functional test of all mice, keyboards, and optical sensors.</li>
+                            <li><strong>Network Link Audit:</strong> Fluke meter test on loose RJ-45 wall faceplates.</li>
+                            <li><strong>Antivirus Definitions:</strong> Push central definition updates across Windows clients.</li>
+                        </ul>
+                    </div>
+
+                    <div class="schedule-card">
+                        <h3>Monthly Diagnostics</h3>
+                        <ul>
+                            <li><strong>Thermal Management:</strong> CPU heat sink thermal paste health inspection.</li>
+                            <li><strong>Disk SMART Checks:</strong> Bad sector scans on all 220+ system SSDs and NVMe drives.</li>
+                            <li><strong>UPS Battery Bank Load Test:</strong> Run full lab load for 20 minutes under battery power.</li>
+                            <li><strong>Software License Audit:</strong> Validate active MATLAB, Oracle, and Windows activations.</li>
+                        </ul>
+                    </div>
+
+                    <div class="schedule-card">
+                        <h3>Semester Pre-Exam Overhaul</h3>
+                        <ul>
+                            <li><strong>OS Image Rollout:</strong> Clean clone deployment via Clonezilla network multicasting.</li>
+                            <li><strong>Clean Environment Reset:</strong> Purge previous batch test files and restore standard user accounts.</li>
+                            <li><strong>Switch Firmware Updates:</strong> Patch Cisco managed switches and router firmware.</li>
+                            <li><strong>Deadstock Audit:</strong> Formal stock verification with HOD and audit committee.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section class="page-section" id="spares-vendors">
+                <div class="section-header">
+                    <h2>Spare Parts Inventory & Vendor AMC Directory</h2>
+                    <p>Current reserve components and authorized hardware support partners</p>
+                </div>
+
+                <div class="spares-grid">
+                    <div class="card-box">
+                        <h3>Active Department Reserve Stock</h3>
+                        <p>Maintained in the CSE Hardware Store Room (Room 205) for instant replacements:</p>
+                        <ul class="inventory-list">
+                            <li><span>DDR4 16GB 3200MHz RAM Modules (Crucial)</span> <span class="stock-pill">14 In Stock</span></li>
+                            <li><span>512GB M.2 NVMe SSDs (Kingston)</span> <span class="stock-pill">9 In Stock</span></li>
+                            <li><span>550W 80-Plus Bronze SMPS (Corsair)</span> <span class="stock-pill">6 In Stock</span></li>
+                            <li><span>USB Optical Mouse (Logitech B100)</span> <span class="stock-pill">25 In Stock</span></li>
+                            <li><span>Standard 104-Key Keyboards (TVS / HP)</span> <span class="stock-pill">18 In Stock</span></li>
+                            <li><span>Cat6 Snagless Patch Cables (2 Meter, Blue)</span> <span class="stock-pill">40 In Stock</span></li>
+                            <li><span>CR2032 3V Lithium Coin Cells</span> <span class="stock-pill">30 In Stock</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="card-box">
+                        <h3>Annual Maintenance Contracts (AMC)</h3>
+                        <p>Authorized service partners committed under institutional service level agreements:</p>
+                        <ul class="inventory-list">
+                            <li>
+                                <div>
+                                    <strong>Dell ProSupport Services</strong><br>
+                                    <small style="color: #4c5a6d;">Contract Ref: MGM/CSE/AMC-2025/08</small>
+                                </div>
+                                <span class="stock-pill">Toll Free: 1800-425-4026</span>
+                            </li>
+                            <li>
+                                <div>
+                                    <strong>HP Enterprise Hardware Care</strong><br>
+                                    <small style="color: #4c5a6d;">Workstations & Laser Printers AMC</small>
+                                </div>
+                                <span class="stock-pill">1800-258-7170</span>
+                            </li>
+                            <li>
+                                <div>
+                                    <strong>APC Schneider Electric</strong><br>
+                                    <small style="color: #4c5a6d;">30kVA Online UPS & Battery Maintenance</small>
+                                </div>
+                                <span class="stock-pill">Toll Free: 1800-103-0011</span>
+                            </li>
+                            <li>
+                                <div>
+                                    <strong>Campus LAN & Cabling Contractor</strong><br>
+                                    <small style="color: #4c5a6d;">Local Structured Cabling Support</small>
+                                </div>
+                                <span class="stock-pill">Mob: +91 98230 45678</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer>
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>Centralized Lab Management System</h4>
+                    <p>
+                        Department of Computer Science & Engineering<br>
+                        MGM's College of Engineering, Airport Road, Nanded - 431605, Maharashtra.<br>
+                        Affiliated to Dr. Babasaheb Ambedkar Technological University (DBATU), Lonere.
+                    </p>
+                    <p style="margin-top: 10px;">
+                        Committed to providing high-performance computing infrastructure and disciplined laboratory environments for future engineering professionals.
+                    </p>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Quick Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Laboratories Directory</a></li>
+                        <li><a href="maintenance.html">Maintenance Registry</a></li>
+                        <li><a href="about.html">Department & Lab Info</a></li>
+                        <li><a href="login.html">Portal Login</a></li>
+                        <li><a href="signup.html">Account Registration</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Lab Support Desk</h4>
+                    <p><strong>System Admin Office:</strong> Room 205 (CSE Dept)</p>
+                    <p><strong>Working Hours:</strong> Mon - Sat: 9:00 AM - 5:30 PM</p>
+                    <p><strong>Email:</strong> cselab@mgmcen.ac.in</p>
+                    <p><strong>Intercom:</strong> Ext. 210 / 212</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025–2026 Department of Computer Science & Engineering, MGM's College of Engineering, Nanded. All rights reserved.</p>
+            </div>
+        </footer>
+
+    </div>
+
+</body>
+
+</html>

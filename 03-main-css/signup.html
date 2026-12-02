@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup - Centralized Lab Management System</title>
+    <link rel="stylesheet" href="signup.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <div class="top">
+                <p>MGM's College of Engineering, Nanded</p>
+                <p>Department of Computer Science & Engineering</p>
+            </div>
+
+            <div class="header-wrap">
+                <div class="header">
+                    <div class="logo">
+                        <div class="logo-box">MGM</div>
+                        <div>
+                            <h2>Centralized Lab Management System</h2>
+                            <p>Academic Year 2025–2026</p>
+                        </div>
+                    </div>
+
+                    <nav>
+                        <a href="index.html">Labs</a>
+                        <a href="maintenance.html">Maintenance</a>
+                        <a href="about.html">About</a>
+                        <a href="login.html">Login</a>
+                        <a href="signup.html" class="active">Signup</a>
+                    </nav>
+                </div>
+            </div>
+        </header>
+
+        <main>
+
+            <section class="page-section signup-section-hero" id="signup-hero">
+
+                <div class="signup-welcome-box">
+                    <h1>Create Your MGM Lab Account</h1>
+                    <p>
+                        Register to obtain laboratory workstation access privileges, reserve practical project slots,
+                        log equipment tickets, and sync your academic course practical submissions.
+                    </p>
+
+                    <div class="signup-benefit-card">
+                        <h4>Terminal Allocation Pass</h4>
+                        <p>Receive your dedicated terminal ID mapping for your semester batch practicals.</p>
+                    </div>
+
+                    <div class="signup-benefit-card">
+                        <h4>Instant Maintenance Dispatch</h4>
+                        <p>Submit bug logs directly to the departmental technicians from your terminal.</p>
+                    </div>
+
+                    <div class="signup-benefit-card">
+                        <h4>Cloud Project Storage</h4>
+                        <p>Access 10GB of synchronized high-speed NFS storage accessible across all 6 labs.</p>
+                    </div>
+                </div>
+
+                <div class="auth-card">
+                    <h2>Account Registration</h2>
+                    <p class="auth-intro">Fill in your official college details to register</p>
+
+                    <form>
+                        <div class="form-group">
+                            <label for="full-name">Full Name (As on College ID)</label>
+                            <input type="text" id="full-name" placeholder="e.g. Rahul Ramesh Sharma" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="prn-input">PRN / Employee ID</label>
+                            <input type="text" id="prn-input" placeholder="e.g. 2023BCSE042 or EMP-1092" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email-input">Official College Email</label>
+                            <input type="email" id="email-input" placeholder="e.g. yourname@mgmcen.ac.in" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="dept-select">Department & Branch</label>
+                            <select id="dept-select">
+                                <option>Computer Science & Engineering (CSE)</option>
+                                <option>Information Technology (IT)</option>
+                                <option>Artificial Intelligence & Data Science (AIDS)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="role-signup">Role Designation</label>
+                            <select id="role-signup">
+                                <option>Student (UG / PG Practical Batches)</option>
+                                <option>Lab Assistant / Technical Staff</option>
+                                <option>Faculty Member / Research Guide</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="pass-signup">Password</label>
+                            <input type="password" id="pass-signup" placeholder="Minimum 8 characters" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="pass-confirm">Confirm Password</label>
+                            <input type="password" id="pass-confirm" placeholder="Re-enter password" required>
+                        </div>
+
+                        <div class="form-terms">
+                            <input type="checkbox" id="terms-check" required>
+                            <label for="terms-check">I agree to abide by the MGM CSE Laboratory Code of Conduct and Workstation Safety Regulations.</label>
+                        </div>
+
+                        <button type="submit" class="btn btn-full">Submit Registration</button>
+                    </form>
+
+                    <div class="auth-link">
+                        Already have an account? <a href="login.html">Login here</a>
+                    </div>
+                </div>
+
+            </section>
+
+            <section class="page-section" id="verification-steps">
+                <div class="section-header">
+                    <h2>Account Onboarding Process</h2>
+                    <p>Four easy steps to activate your laboratory system terminal profile</p>
+                </div>
+
+                <div class="roadmap-grid">
+                    <div class="roadmap-card">
+                        <div class="step-number">1</div>
+                        <h3>Online Submission</h3>
+                        <p>Complete the registration form with your valid college PRN and official @mgmcen.ac.in email address.</p>
+                    </div>
+
+                    <div class="roadmap-card">
+                        <div class="step-number">2</div>
+                        <h3>Email Confirmation</h3>
+                        <p>Check your college inbox and click the authentication link to verify your institutional ownership.</p>
+                    </div>
+
+                    <div class="roadmap-card">
+                        <div class="step-number">3</div>
+                        <h3>Faculty Roster Sync</h3>
+                        <p>The respective Lab In-Charge or HOD validates your enrollment in the semester practical roster.</p>
+                    </div>
+
+                    <div class="roadmap-card">
+                        <div class="step-number">4</div>
+                        <h3>Terminal Ready</h3>
+                        <p>Your login credentials activate across all 220+ lab workstations, NFS drive, and ticketing portal.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="page-section" id="lab-conduct">
+                <div class="section-header">
+                    <h2>Laboratory Code of Conduct</h2>
+                    <p>Rules and student responsibilities established by the Department of CSE</p>
+                </div>
+
+                <div class="conduct-grid">
+                    <div class="conduct-card">
+                        <h3>Equipment Responsibility</h3>
+                        <ul>
+                            <li>Workstations are institutional property; treat monitors, keyboards, and mice with care.</li>
+                            <li>Do not swap keyboards, mice, or power cords between adjacent PC benches.</li>
+                            <li>Report any pre-existing physical scratch, cracked casing, or malfunction before class begins.</li>
+                            <li>Damage resulting from negligence will be referred to the Department Disciplinary Panel.</li>
+                        </ul>
+                    </div>
+
+                    <div class="conduct-card">
+                        <h3>Software & Cyber Ethics</h3>
+                        <ul>
+                            <li>Do not attempt to bypass local administrator security policies or firewall restrictions.</li>
+                            <li>Mining cryptocurrency, torrenting, or playing video games on lab PCs is strictly forbidden.</li>
+                            <li>Saving illegal, offensive, or pirated media files will lead to immediate account suspension.</li>
+                            <li>Always store your academic code projects in your designated /home/student/ drive.</li>
+                        </ul>
+                    </div>
+
+                    <div class="conduct-card">
+                        <h3>Environmental Discipline</h3>
+                        <ul>
+                            <li>Maintain silence and discipline inside all air-conditioned computer halls.</li>
+                            <li>No eatables, chewing gum, tea, coffee, or open beverages are permitted on desks.</li>
+                            <li>Ensure your workstation monitor is powered off and chair is pushed in upon leaving.</li>
+                            <li>Leave the workstation desk neat and orderly for the following practical batch.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section class="page-section" id="helpdesk-banner">
+                <div class="helpdesk-box">
+                    <div>
+                        <h3>Encountering PRN or Verification Difficulties?</h3>
+                        <p>
+                            If your PRN is not recognized during registration, or if your college email has not yet been issued,
+                            visit the CSE Department Technical Staff Office for manual verification.
+                        </p>
+                    </div>
+
+                    <div class="helpdesk-contacts">
+                        <p><strong>Location:</strong> Room 205, CSE Academic Wing</p>
+                        <p><strong>Timing:</strong> 9:30 AM – 5:30 PM (Mon – Sat)</p>
+                        <p><strong>Email:</strong> sysadmin@mgmcen.ac.in</p>
+                        <p><strong>Extension:</strong> Ext. 210</p>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer>
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>Centralized Lab Management System</h4>
+                    <p>
+                        Department of Computer Science & Engineering<br>
+                        MGM's College of Engineering, Airport Road, Nanded - 431605, Maharashtra.<br>
+                        Affiliated to Dr. Babasaheb Ambedkar Technological University (DBATU), Lonere.
+                    </p>
+                    <p style="margin-top: 10px;">
+                        Committed to providing high-performance computing infrastructure and disciplined laboratory environments for future engineering professionals.
+                    </p>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Quick Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Laboratories Directory</a></li>
+                        <li><a href="maintenance.html">Maintenance Registry</a></li>
+                        <li><a href="about.html">Department & Lab Info</a></li>
+                        <li><a href="login.html">Portal Login</a></li>
+                        <li><a href="signup.html">Account Registration</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Lab Support Desk</h4>
+                    <p><strong>System Admin Office:</strong> Room 205 (CSE Dept)</p>
+                    <p><strong>Working Hours:</strong> Mon - Sat: 9:00 AM - 5:30 PM</p>
+                    <p><strong>Email:</strong> cselab@mgmcen.ac.in</p>
+                    <p><strong>Intercom:</strong> Ext. 210 / 212</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025–2026 Department of Computer Science & Engineering, MGM's College of Engineering, Nanded. All rights reserved.</p>
+            </div>
+        </footer>
+
+    </div>
+
+</body>
+
+</html>

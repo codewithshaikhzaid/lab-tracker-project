@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Centralized Lab Management System — MGM's College of Engineering</title>
+  <meta name="description" content="Centralized laboratory asset management, maintenance scheduling, and equipment inventory portal for the Department of Computer Science &amp; Engineering, MGM's College of Engineering.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="top-strip">
+    <div class="container top-strip-inner">
+      <span><strong>MGM's College of Engineering</strong>, Nanded</span>
+      <span>Department of Computer Science &amp; Engineering</span>
+    </div>
+  </div>
+
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3 4 20h5l3-7 3 7h5L12 3Z" />
+            <path d="M9.5 14h5" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">Centralized Lab Management System</span>
+          <span class="brand-sub">Academic Year 2025–2026</span>
+        </span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="index.html#labs" class="nav-link">Labs</a></li>
+          <li><a href="index.html#maintenance" class="nav-link">Maintenance</a></li>
+          <li><a href="index.html#about" class="nav-link">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="container hero-inner">
+        <h1 class="hero-title">Centralized Lab Management System</h1>
+        <p class="hero-subtitle">
+          A single institutional register for tracking laboratory equipment, scheduling preventive maintenance, and recording service history across every departmental laboratory on campus.
+        </p>
+        <div class="hero-actions">
+          <a href="#labs" class="btn btn-primary">View Laboratories</a>
+          <a href="#maintenance" class="btn btn-secondary">Maintenance Registry</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-block">
+            <span class="value">5</span>
+            <span class="label">Laboratories</span>
+          </div>
+          <div class="stat-sep"></div>
+          <div class="stat-block">
+            <span class="value">216</span>
+            <span class="label">Monitored Assets</span>
+          </div>
+          <div class="stat-sep"></div>
+          <div class="stat-block">
+            <span class="value">203</span>
+            <span class="label">Operational</span>
+          </div>
+          <div class="stat-sep"></div>
+          <div class="stat-block">
+            <span class="value">13</span>
+            <span class="label">Under Service</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="labs" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="rule"></span>
+          <h2>Departmental Laboratories</h2>
+          <p>Five departmental laboratories, each maintaining its own equipment register, calibration schedule, and safety protocol under a dedicated faculty in-charge.</p>
+        </div>
+
+        <div class="lab-index">
+
+          <a href="computer-lab.html" class="lab-row">
+            <span class="icon-tile">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="12" rx="1.5" />
+                <path d="M8 20h8M12 16v4" />
+              </svg>
+            </span>
+            <span class="lab-row-main">
+              <span class="lab-row-title">Computer Laboratory</span>
+              <span class="lab-row-desc">High-performance workstations, a local RAID server, and gigabit networking supporting operating systems, database, and web technology coursework.</span>
+            </span>
+            <span class="lab-row-count">60 Units</span>
+            <span class="lab-row-status"><span class="badge badge-operational">Operational</span></span>
+          </a>
+
+          <a href="electronics-lab.html" class="lab-row">
+            <span class="icon-tile">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="16" rx="1.5" />
+                <path d="M6 12h2l1.5-5 3 10 1.5-5H18" />
+              </svg>
+            </span>
+            <span class="lab-row-main">
+              <span class="lab-row-title">Electronics &amp; Communication Lab</span>
+              <span class="lab-row-desc">Digital oscilloscopes, function generators, and spectrum analysis equipment for circuit prototyping and signal measurement practicals.</span>
+            </span>
+            <span class="lab-row-count">48 Units</span>
+            <span class="lab-row-status"><span class="badge badge-operational">Operational</span></span>
+          </a>
+
+          <a href="electrical-lab.html" class="lab-row">
+            <span class="icon-tile">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" />
+              </svg>
+            </span>
+            <span class="lab-row-main">
+              <span class="lab-row-title">Electrical Machines Lab</span>
+              <span class="lab-row-desc">DC motor-generator sets, transformers, and induction motor test benches for power systems and electrical machines coursework.</span>
+            </span>
+            <span class="lab-row-count">34 Units</span>
+            <span class="lab-row-status"><span class="badge badge-maintenance">Under Maintenance</span></span>
+          </a>
+
+          <a href="physics-lab.html" class="lab-row">
+            <span class="icon-tile">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="7" />
+                <circle cx="12" cy="12" r="2.4" />
+                <path d="M12 2v3M12 19v3M2 12h3M19 12h3" />
+              </svg>
+            </span>
+            <span class="lab-row-main">
+              <span class="lab-row-title">Physics Laboratory</span>
+              <span class="lab-row-desc">Optical benches, grating spectrometers, and sonometer apparatus supporting Engineering Physics practical sessions.</span>
+            </span>
+            <span class="lab-row-count">35 Units</span>
+            <span class="lab-row-status"><span class="badge badge-calibration">Calibration Due</span></span>
+          </a>
+
+          <a href="chemistry-lab.html" class="lab-row">
+            <span class="icon-tile">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3" />
+                <path d="M8 15h8" />
+              </svg>
+            </span>
+            <span class="lab-row-main">
+              <span class="lab-row-title">Chemistry Laboratory</span>
+              <span class="lab-row-desc">Analytical balances, refrigerated centrifuges, and distillation apparatus for Engineering Chemistry coursework.</span>
+            </span>
+            <span class="lab-row-count">42 Units</span>
+            <span class="lab-row-status"><span class="badge badge-operational">Operational</span></span>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="maintenance" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="rule"></span>
+          <h2>Quick Maintenance Status</h2>
+          <p>A running log of the most recent servicing entries, calibration checks, and pending repairs across all laboratories.</p>
+        </div>
+        <div class="table-card">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th scope="col">Asset ID</th>
+                <th scope="col">Equipment</th>
+                <th scope="col">Laboratory</th>
+                <th scope="col">Last Serviced</th>
+                <th scope="col">Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="asset-tag">LT-CS-023</span></td>
+                <td>HP ProDesk 400 G9 Tower</td>
+                <td>Computer Lab</td>
+                <td>August 14, 2026</td>
+                <td><span class="badge badge-maintenance">Under Maintenance</span></td>
+              </tr>
+              <tr>
+                <td><span class="asset-tag">ECL-PS-014</span></td>
+                <td>Aplab L3220 Dual DC Power Supply</td>
+                <td>Electronics Lab</td>
+                <td>August 28, 2026</td>
+                <td><span class="badge badge-maintenance">Under Maintenance</span></td>
+              </tr>
+              <tr>
+                <td><span class="asset-tag">EML-MGS-004</span></td>
+                <td>DC Motor Generator Set</td>
+                <td>Electrical Machines Lab</td>
+                <td>September 02, 2026</td>
+                <td><span class="badge badge-maintenance">Under Maintenance</span></td>
+              </tr>
+              <tr>
+                <td><span class="asset-tag">PHL-OB-006</span></td>
+                <td>Optical Bench Assembly</td>
+                <td>Physics Lab</td>
+                <td>July 30, 2026</td>
+                <td><span class="badge badge-calibration">Calibration Due</span></td>
+              </tr>
+              <tr>
+                <td><span class="asset-tag">CHL-BAL-005</span></td>
+                <td>Shimadzu ATX224 Analytical Balance</td>
+                <td>Chemistry Lab</td>
+                <td>August 22, 2026</td>
+                <td><span class="badge badge-maintenance">Under Maintenance</span></td>
+              </tr>
+              <tr>
+                <td><span class="asset-tag">PHL-NVL-003</span></td>
+                <td>Sodium Vapour Discharge Lamp</td>
+                <td>Physics Lab</td>
+                <td>September 18, 2026</td>
+                <td><span class="badge badge-calibration">Calibration Due</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-copy">
+            <h3>Streamlining Laboratory Governance</h3>
+            <p>
+              The Centralized Lab Management System was built to address equipment downtime, misplaced instruments, and delayed maintenance across departmental laboratories.
+            </p>
+            <p>
+              By keeping one digital register of hardware specifications, operational status, and calibration schedules, faculty coordinators and lab assistants can plan around what's actually available rather than relying on paper logs.
+            </p>
+          </div>
+          <dl class="spec-list">
+            <div class="spec-row">
+              <span class="icon-tile sm">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7 3h7l3 3v15H7Z" />
+                  <path d="M14 3v3h3" />
+                  <path d="M9 12h6M9 16h6" />
+                </svg>
+              </span>
+              <div class="spec-row-body">
+                <dt>Unified Asset Registry</dt>
+                <dd>Every instrument across all five laboratories is recorded under a standard asset tag, configuration, and working status.</dd>
+              </div>
+            </div>
+            <div class="spec-row">
+              <span class="icon-tile sm">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.7 6.3a4 4 0 0 1-5.4 5.4L4 17l3 3 5.3-5.3a4 4 0 0 1 5.4-5.4L21 6l-3-3-3.3 3.3Z" />
+                </svg>
+              </span>
+              <div class="spec-row-body">
+                <dt>Preventive Scheduling</dt>
+                <dd>Service intervals and calibration due-dates are tracked so no instrument goes unchecked before a practical session.</dd>
+              </div>
+            </div>
+            <div class="spec-row">
+              <span class="icon-tile sm">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3l7 3v6c0 5-3.5 8-7 9-3.5-1-7-4-7-9V6l7-3Z" />
+                  <path d="M9 12l2 2 4-4" />
+                </svg>
+              </span>
+              <div class="spec-row-body">
+                <dt>Safety Compliance</dt>
+                <dd>Each laboratory publishes its own safety protocols, reviewed each semester by the faculty in-charge.</dd>
+              </div>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <span class="brand-mark">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3 4 20h5l3-7 3 7h5L12 3Z" />
+                <path d="M9.5 14h5" />
+              </svg>
+            </span>
+            <span class="footer-brand-text">Centralized Lab Management System</span>
+          </div>
+          <p>Maintained by the Department of Computer Science &amp; Engineering, MGM's College of Engineering, Nanded, for the centralized tracking of laboratory equipment across all academic departments.</p>
+        </div>
+        <div>
+          <h3 class="footer-heading">Laboratories</h3>
+          <ul class="footer-links">
+            <li><a href="computer-lab.html">Computer Laboratory</a></li>
+            <li><a href="electronics-lab.html">Electronics &amp; Comm Lab</a></li>
+            <li><a href="electrical-lab.html">Electrical Machines Lab</a></li>
+            <li><a href="physics-lab.html">Physics Laboratory</a></li>
+            <li><a href="chemistry-lab.html">Chemistry Laboratory</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">System</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#labs">Laboratories</a></li>
+            <li><a href="index.html#maintenance">Maintenance Registry</a></li>
+            <li><a href="index.html#about">About</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Department of Computer Science &amp; Engineering, MGM's College of Engineering</span>
+        <span>&copy; 2026 Centralized Lab Management System. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

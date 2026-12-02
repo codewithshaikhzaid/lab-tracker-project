@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LabTracker - Computer Lab Management | MGM College of Engineering, Nanded</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="header-wrap">
+            <div class="nav-left">
+                <a href="index.html">
+                    <div class="logo-box">
+                        <img src="mgm-logo.png" alt="MGM College Logo" class="mgm-official-logo">
+                    </div>
+                    <div class="nav-brand">
+                        <span class="nav-brand-title">LabTracker</span>
+                        <span class="nav-brand-sub">MGM's College of Engineering, Nanded - CSE Dept.</span>
+                    </div>
+                </a>
+            </div>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+            <nav id="main-nav">
+                <a href="index.html" class="active">Labs</a>
+                <a href="maintenance.html">Maintenance</a>
+                <a href="about.html">About</a>
+                <a href="login.html">Login</a>
+                <a href="signup.html">Signup</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero-section">
+            <div class="hero-container">
+                <div class="hero-text">
+                    <div class="hero-college-name">
+                        MGM's College of Engineering, Nanded &bull; Dept. of CSE
+                    </div>
+                    <h1 class="hero-title">
+                        Computer Lab <span>Tracker</span><br>
+                        Management System
+                    </h1>
+                    <p class="hero-desc">
+                        This system is made to keep track of all the computer labs in the CSE department. Lab staff can log maintenance issues, check system status, and keep records of all equipment in one place.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="maintenance.html" class="btn btn-primary">
+                            Report an Issue
+                        </a>
+                        <a href="about.html" class="btn btn-ghost">
+                            Lab Details
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-video-frame">
+                    <div class="hero-video-frame-inner">
+                        <div class="video-frame-header">
+                            <span class="video-frame-title">LabTracker Overview</span>
+                        </div>
+
+                        <div class="video-media-wrap">
+                            <video id="intro-video" class="hero-main-video" src="LabTracker_Computer_Lab_Motion_Deck.mp4" autoplay muted loop playsinline></video>
+                        </div>
+
+                        <div class="video-frame-controls">
+                            <button class="video-control-btn" id="mute-btn" type="button">
+                                <svg id="icon-mute" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                                    <line x1="23" y1="9" x2="17" y2="15"></line>
+                                    <line x1="17" y1="9" x2="23" y2="15"></line>
+                                </svg>
+                                <svg id="icon-sound" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none;">
+                                    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                                    <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                                </svg>
+                                <span id="mute-label">Unmute</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats-section">
+            <div class="stats-inner">
+                <div class="stat-card">
+                    <div class="stat-number">4</div>
+                    <div class="stat-label">Total Labs</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">150</div>
+                    <div class="stat-label">Total Computers</div>
+                </div>
+                <div class="stat-card stat-green">
+                    <div class="stat-number">144</div>
+                    <div class="stat-label">Working</div>
+                </div>
+                <div class="stat-card stat-amber">
+                    <div class="stat-number">4</div>
+                    <div class="stat-label">Under Repair</div>
+                </div>
+                <div class="stat-card stat-red">
+                    <div class="stat-number">2</div>
+                    <div class="stat-label">Not Working</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="labs-section">
+            <div class="section-header">
+                <div>
+                    <h2 class="section-title">Department Labs</h2>
+                    <p class="section-sub">Computer Science &amp; Engineering &bull; Academic Year 2025-2026</p>
+                </div>
+            </div>
+
+            <div class="labs-grid">
+
+                <div class="lab-card">
+                    <div class="lab-card-accent-bar"></div>
+                    <div class="lab-card-inner">
+                        <div class="lab-card-top">
+                            <div class="lab-header-main">
+                                <div class="lab-icon-box">L1</div>
+                                <div class="lab-title-wrap">
+                                    <h3 class="lab-name">CSE Lab 1</h3>
+                                    <span class="lab-type-badge">Programming Lab</span>
+                                </div>
+                            </div>
+                            <span class="lab-status-badge">Active</span>
+                        </div>
+
+                        <div class="lab-specs-grid">
+                            <div class="spec-cell">
+                                <span class="spec-label">Room No.</span>
+                                <span class="spec-val">B-101</span>
+                            </div>
+                            <div class="spec-cell">
+                                <span class="spec-label">Total PCs</span>
+                                <span class="spec-val">40</span>
+                            </div>
+                            <div class="spec-cell">
+                                <span class="spec-label">Working</span>
+                                <span class="spec-val spec-highlight">38</span>
+                            </div>
+                            <div class="spec-cell">
+                                <span class="spec-label">Availability</span>
+                                <span class="spec-val">95%</span>
+                            </div>
+                            <div class="spec-cell full-width">
+                                <span class="spec-label">Faculty In-charge</span>
+                                <span class="spec-val spec-person">Prof. R. Patil</span>
+                            </div>
+                            <div class="spec-cell full-width">
+                                <span class="spec-label">Lab Technician</span>
+                                <span class="spec-val spec-person">Mr. A. Jadhav</span>
+                            </div>
+                        </div>
+
+                        <div class="lab-progress-section">
+                            <div class="lab-progress-header">
+                                <span class="progress-header-label">System Health</span>
+                                <span class="progress-header-pct">95% working</span>
+                            </div>
+                            <div class="lab-progress-track">
+                                <div class="lab-progress-fill" style="width: 95%;"></div>
+                            </div>
+                        </div>
+
+                        <a href="maintenance.html?lab=CSE%20Lab%201" class="btn-card">
+                            <span>View Maintenance Records</span>
+                            <span class="btn-arrow">&rarr;</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="lab-card">
+                    <div class="lab-card-accent-bar"></div>
+                    <div class="lab-card-inner">
+                        <div class="lab-card-top">
+                            <div class="lab-header-main">
+                                <div class="lab-icon-box">L2</div>
+                                <div class="lab-title-wrap">
+                                    <h3 class="lab-name">CSE Lab 2</h3>
+                                    <span class="lab-type-badge">Web Technology Lab</span>
+                                </div>
+                            </div>
+                            <span class="lab-status-badge">Active</span>
+                        </div>
+
+                        <div class="lab-specs-grid">
+                            <div class="spec-cell">
+                                <span class="spec-label">Room No.</span>
+                                <span class="spec-val">B-102</span>
+                            </div>
+                            <div class="spec-cell">
+                                <span class="spec-label">Total PCs</span>
+                                <span class="spec-val">40</span>
+                            </div>
+                            <div class="spec-cell">
+                                <span class="spec-label">Working</span>
+                                <span class="spec-val spec-highlight">38</span>
+                            </div>
+                            <div class="spec-cell">
+                                <span class="spec-label">Availability</span>
+                                <span class="spec-val">95%</span>
+                            </div>
+                            <div class="spec-cell full-width">
+                                <span class="spec-label">Faculty In-charge</span>
+                                <span class="spec-val spec-person">Prof. S. Kulkarni</span>
+                            </div>
+                            <div class="spec-cell full-width">
+                                <span class="spec-label">Lab Technician</span>
+                                <span class="spec-val spec-person">Mr. A. Jadhav</span>
+                            </div>
+                        </div>
+
+                        <div class="lab-progress-section">
+                            <div class="lab-progress-header">
+                                <span class="progress-header-label">System Health</span>
+                                <span class="progress-header-pct">95% working</span>
+                            </div>
+                            <div class="lab-progress-track">
+                                <div class="lab-progress-fill" style="width: 95%;"></div>
+                            </div>
+                        </div>
+
+                        <a href="maintenance.html?lab=CSE%20Lab%202" class="btn-card">
+                            <span>View Maintenance Records</span>
+                            <span class="btn-arrow">&rarr;</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="lab-card">
+                    <div class="lab-card-accent-bar"></div>
+                    <div class="lab-card-inner">
+                        <div class="lab-card-top">
+                            <div class="lab-header-main">
+                                <div class="lab-icon-box">L3</div>
+                                <div class="lab-title-wrap">
+                                    <h3 class="lab-name">CSE Lab 3</h3>
+                                    <span class="lab-type-badge">DBMS Lab</span>
+                                </div>
+                            </div>
+                            <span class="lab-status-badge">Active</span>
+                        </div>
+
+                        <div class="lab-specs-grid">
+                            <div class="spec-cell">
+                                <span class="spec-label">Room No.</span>
+                                <span class="spec-val">B-103</span>
+                            </div>
+                            <div class="spec-cell">
+                                <span class="spec-label">Total PCs</span>
+                                <span class="spec-val">35</span>
+                            </div>
+                            <div class="spec-cell">
+                                <span class="spec-label">Working</span>
+                                <span class="spec-val spec-highlight">34</span>
+                            </div>
+                            <div class="spec-cell">
+                                <span class="spec-label">Availability</span>
+                                <span class="spec-val">97%</span>
+                            </div>
+                            <div class="spec-cell full-width">
+                                <span class="spec-label">Faculty In-charge</span>
+                                <span class="spec-val spec-person">Prof. M. Sharma</span>
+                            </div>
+                            <div class="spec-cell full-width">
+                                <span class="spec-label">Lab Technician</span>
+                                <span class="spec-val spec-person">Mr. A. Jadhav</span>
+                            </div>
+                        </div>
+
+                        <div class="lab-progress-section">
+                            <div class="lab-progress-header">
+                                <span class="progress-header-label">System Health</span>
+                                <span class="progress-header-pct">97% working</span>
+                            </div>
+                            <div class="lab-progress-track">
+                                <div class="lab-progress-fill" style="width: 97%;"></div>
+                            </div>
+                        </div>
+
+                        <a href="maintenance.html?lab=CSE%20Lab%203" class="btn-card">
+                            <span>View Maintenance Records</span>
+                            <span class="btn-arrow">&rarr;</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="lab-card">
+                    <div class="lab-card-accent-bar"></div>
+                    <div class="lab-card-inner">
+                        <div class="lab-card-top">
+                            <div class="lab-header-main">
+                                <div class="lab-icon-box">L4</div>
+                                <div class="lab-title-wrap">
+                                    <h3 class="lab-name">CSE Lab 4</h3>
+                                    <span class="lab-type-badge">Networks and OS Lab</span>
+                                </div>
+                            </div>
+                            <span class="lab-status-badge">Active</span>
+                        </div>
+
+                        <div class="lab-specs-grid">
+                            <div class="spec-cell">
+                                <span class="spec-label">Room No.</span>
+                                <span class="spec-val">B-104</span>
+                            </div>
+                            <div class="spec-cell">
+                                <span class="spec-label">Total PCs</span>
+                                <span class="spec-val">35</span>
+                            </div>
+                            <div class="spec-cell">
+                                <span class="spec-label">Working</span>
+                                <span class="spec-val spec-highlight">34</span>
+                            </div>
+                            <div class="spec-cell">
+                                <span class="spec-label">Availability</span>
+                                <span class="spec-val">97%</span>
+                            </div>
+                            <div class="spec-cell full-width">
+                                <span class="spec-label">Faculty In-charge</span>
+                                <span class="spec-val spec-person">Prof. A. Deshmukh</span>
+                            </div>
+                            <div class="spec-cell full-width">
+                                <span class="spec-label">Lab Technician</span>
+                                <span class="spec-val spec-person">Mr. A. Jadhav</span>
+                            </div>
+                        </div>
+
+                        <div class="lab-progress-section">
+                            <div class="lab-progress-header">
+                                <span class="progress-header-label">System Health</span>
+                                <span class="progress-header-pct">97% working</span>
+                            </div>
+                            <div class="lab-progress-track">
+                                <div class="lab-progress-fill" style="width: 97%;"></div>
+                            </div>
+                        </div>
+
+                        <a href="maintenance.html?lab=CSE%20Lab%204" class="btn-card">
+                            <span>View Maintenance Records</span>
+                            <span class="btn-arrow">&rarr;</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="actions-section">
+            <h2 class="section-title">Quick Actions</h2>
+            <div class="actions-grid">
+                <a href="maintenance.html" class="action-card">
+                    <div class="action-icon action-icon-red">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                    </div>
+                    <div class="action-text">
+                        <strong>Report Equipment Issue</strong>
+                        <span>Log a hardware or software problem</span>
+                    </div>
+                </a>
+                <a href="maintenance.html" class="action-card">
+                    <div class="action-icon action-icon-blue">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>
+                    </div>
+                    <div class="action-text">
+                        <strong>View Maintenance Records</strong>
+                        <span>See all logged issues and their status</span>
+                    </div>
+                </a>
+                <a href="about.html" class="action-card">
+                    <div class="action-icon action-icon-green">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                    </div>
+                    <div class="action-text">
+                        <strong>Lab Specifications</strong>
+                        <span>Hardware details and software list</span>
+                    </div>
+                </a>
+                <button type="button" class="action-card" onclick="window.print()">
+                    <div class="action-icon action-icon-slate">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+                    </div>
+                    <div class="action-text">
+                        <strong>Print Summary</strong>
+                        <span>Print this page as a report</span>
+                    </div>
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>MGM's College of Engineering, Nanded &bull; CSE Dept. &bull; LabTracker &bull; By Shaikh Abbu Zaid (311) &amp; Sarvesh Shinde (307)</p>
+    </footer>
+
+    <script>
+        var video = document.getElementById('intro-video');
+        var muteBtn = document.getElementById('mute-btn');
+        var iconMute = document.getElementById('icon-mute');
+        var iconSound = document.getElementById('icon-sound');
+        var muteLabel = document.getElementById('mute-label');
+
+        if (muteBtn && video) {
+            muteBtn.addEventListener('click', function () {
+                video.muted = !video.muted;
+                if (video.muted) {
+                    iconMute.style.display = 'block';
+                    iconSound.style.display = 'none';
+                    muteLabel.textContent = 'Unmute';
+                } else {
+                    iconMute.style.display = 'none';
+                    iconSound.style.display = 'block';
+                    muteLabel.textContent = 'Mute';
+                }
+            });
+        }
+
+        var menuBtn = document.getElementById('mobile-menu-btn');
+        var mainNav = document.getElementById('main-nav');
+        if (menuBtn && mainNav) {
+            menuBtn.addEventListener('click', function () {
+                mainNav.classList.toggle('nav-open');
+            });
+            mainNav.querySelectorAll('a').forEach(function(link) {
+                link.addEventListener('click', function() {
+                    mainNav.classList.remove('nav-open');
+                });
+            });
+        }
+    </script>
+
+</body>
+
+</html>

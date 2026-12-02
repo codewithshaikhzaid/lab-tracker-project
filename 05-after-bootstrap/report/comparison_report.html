@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>LabTracker - Bootstrap Migration Comparison Report</title>
+    <style>
+        @page {
+            size: A4 landscape;
+            margin: 8mm 12mm;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            color: #212529;
+            background: #ffffff;
+            font-size: 11px;
+            line-height: 1.4;
+        }
+
+        .page {
+            page-break-after: always;
+            height: 194mm;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            position: relative;
+            padding-bottom: 2mm;
+        }
+
+        .page:last-child {
+            page-break-after: avoid;
+        }
+
+        
+        .report-header {
+            border-bottom: 2px solid #0d6efd;
+            padding-bottom: 6px;
+            margin-bottom: 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+        }
+
+        .report-title-group h1 {
+            font-size: 15px;
+            font-weight: 700;
+            color: #0d6efd;
+            margin-bottom: 2px;
+        }
+
+        .report-title-group p {
+            font-size: 10px;
+            color: #6c757d;
+        }
+
+        .report-meta {
+            text-align: right;
+            font-size: 9.5px;
+            color: #495057;
+            line-height: 1.3;
+        }
+
+        .report-meta strong {
+            color: #212529;
+        }
+
+        
+        .section-bar {
+            background: #f8f9fa;
+            border-left: 4px solid #0d6efd;
+            padding: 4px 8px;
+            margin-bottom: 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .section-bar h2 {
+            font-size: 12px;
+            font-weight: 600;
+            color: #212529;
+        }
+
+        .section-badge {
+            background: #e7f1ff;
+            color: #0d6efd;
+            font-size: 9px;
+            font-weight: 600;
+            padding: 2px 6px;
+            border-radius: 3px;
+        }
+
+        
+        .comparison-grid {
+            display: flex;
+            gap: 12px;
+            flex: 1;
+            margin-bottom: 8px;
+            min-height: 0;
+        }
+
+        .compare-col {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            border: 1px solid #dee2e6;
+            border-radius: 6px;
+            overflow: hidden;
+            background: #ffffff;
+        }
+
+        .col-header {
+            padding: 4px 8px;
+            font-size: 10px;
+            font-weight: 600;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .col-header.before {
+            background: #fff3cd;
+            color: #856404;
+            border-bottom: 1px solid #ffeeba;
+        }
+
+        .col-header.after {
+            background: #d1e7dd;
+            color: #0f5132;
+            border-bottom: 1px solid #badbcc;
+        }
+
+        .col-screenshot {
+            flex: 1;
+            background: #f1f3f5;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            padding: 4px;
+        }
+
+        .col-screenshot img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            border-radius: 4px;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+        }
+
+        
+        .notes-box {
+            background: #f8f9fa;
+            border: 1px solid #e9ecef;
+            border-radius: 4px;
+            padding: 5px 10px;
+            margin-top: 2px;
+        }
+
+        .notes-box h3 {
+            font-size: 10px;
+            font-weight: 600;
+            color: #495057;
+            margin-bottom: 2px;
+        }
+
+        .notes-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px 16px;
+            list-style: none;
+        }
+
+        .notes-list li {
+            font-size: 9px;
+            color: #495057;
+            position: relative;
+            padding-left: 10px;
+        }
+
+        .notes-list li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: #0d6efd;
+            font-weight: bold;
+        }
+
+        
+        .summary-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 9px;
+            margin-bottom: 6px;
+        }
+
+        .summary-table th, .summary-table td {
+            border: 1px solid #dee2e6;
+            padding: 3px 6px;
+            text-align: left;
+        }
+
+        .summary-table th {
+            background: #e9ecef;
+            font-weight: 600;
+        }
+
+        .summary-table tr:nth-child(even) td {
+            background: #f8f9fa;
+        }
+
+        
+        .report-footer {
+            border-top: 1px solid #dee2e6;
+            padding-top: 3px;
+            display: flex;
+            justify-content: space-between;
+            font-size: 8.5px;
+            color: #868e96;
+        }
+    </style>
+</head>
+<body>
+
+    
+    <div class="page">
+        <div>
+            <div class="report-header">
+                <div class="report-title-group">
+                    <h1>MGM's College of Engineering, Nanded &bull; Dept. of CSE</h1>
+                    <p>Web Application Development (WAD) &bull; Project Migration Report: Pure CSS vs Bootstrap 5</p>
+                </div>
+                <div class="report-meta">
+                    <strong>Project:</strong> LabTracker System<br>
+                    <strong>Students:</strong> Shaikh Abbu Zaid (311) &amp; Sarvesh Shinde (307) | <strong>Academic Year:</strong> 2025-2026
+                </div>
+            </div>
+
+            
+            <table class="summary-table">
+                <thead>
+                    <tr>
+                        <th style="width: 20%;">Feature Aspect</th>
+                        <th style="width: 40%;">Before Bootstrap (Custom CSS)</th>
+                        <th style="width: 40%;">After Bootstrap (Bootstrap 5.3)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>CSS Codebase</strong></td>
+                        <td>950+ lines in <code>style.css</code> + page-specific CSS files (all commented out)</td>
+                        <td>0 custom CSS rules used; powered entirely by standard Bootstrap utility classes</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Navigation Bar</strong></td>
+                        <td>Custom flexbox navbar with handwritten JavaScript class toggle for mobile menu</td>
+                        <td>Bootstrap <code>navbar navbar-expand-lg navbar-dark bg-dark</code> with native collapse</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Layout System</strong></td>
+                        <td>CSS Grid (<code>grid-template-columns</code>) and custom media queries for breakpoints</td>
+                        <td>Bootstrap 12-column grid system (<code>container</code>, <code>row</code>, <code>col-md-*</code>)</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="section-bar">
+                <h2>1. Home Page: Header, Hero Section &amp; System Health Statistics</h2>
+                <span class="section-badge">File: index.html</span>
+            </div>
+        </div>
+
+        <div class="comparison-grid">
+            <div class="compare-col">
+                <div class="col-header before">
+                    <span>Before: Pure Custom CSS</span>
+                    <span>style.css</span>
+                </div>
+                <div class="col-screenshot">
+                    <img src="screenshots/before_index.png" alt="Before Bootstrap Index">
+                </div>
+            </div>
+            <div class="compare-col">
+                <div class="col-header after">
+                    <span>After: Bootstrap 5 Implementation</span>
+                    <span>Bootstrap 5.3 + Icons</span>
+                </div>
+                <div class="col-screenshot">
+                    <img src="screenshots/after_index.png" alt="After Bootstrap Index">
+                </div>
+            </div>
+        </div>
+
+        <div class="notes-box">
+            <h3>Key Observations:</h3>
+            <ul class="notes-list">
+                <li><strong>Navbar:</strong> Migrated to Bootstrap dark navbar with responsive hamburger toggler.</li>
+                <li><strong>Hero Banner:</strong> Built using Bootstrap <code>display-5</code>, <code>lead</code> text, and responsive <code>col-lg-7 / col-lg-5</code>.</li>
+                <li><strong>Video Frame:</strong> Framed inside Bootstrap <code>card shadow border-0</code> with <code>ratio ratio-16x9</code> video wrapper.</li>
+                <li><strong>Stats Cards:</strong> Replaced custom grid with Bootstrap <code>row g-3</code> and colored border utility cards.</li>
+            </ul>
+        </div>
+
+        <div class="report-footer">
+            <span>LabTracker Project &bull; MGM College of Engineering, Nanded &bull; CSE Department</span>
+            <span>Page 1 of 6</span>
+        </div>
+    </div>
+
+    
+    <div class="page">
+        <div>
+            <div class="report-header">
+                <div class="report-title-group">
+                    <h1>MGM's College of Engineering, Nanded &bull; Dept. of CSE</h1>
+                    <p>Web Application Development (WAD) &bull; Project Migration Report: Pure CSS vs Bootstrap 5</p>
+                </div>
+                <div class="report-meta">
+                    <strong>Project:</strong> LabTracker System<br>
+                    <strong>Students:</strong> Shaikh Abbu Zaid (311) &amp; Sarvesh Shinde (307) | <strong>Academic Year:</strong> 2025-2026
+                </div>
+            </div>
+
+            <div class="section-bar">
+                <h2>2. Home Page: Department Lab Cards &amp; Quick Action Buttons</h2>
+                <span class="section-badge">File: index.html (Complete View)</span>
+            </div>
+        </div>
+
+        <div class="comparison-grid">
+            <div class="compare-col">
+                <div class="col-header before">
+                    <span>Before: Custom CSS Grid &amp; Accent Bars</span>
+                    <span>zaid'sproject_before_boostrap</span>
+                </div>
+                <div class="col-screenshot">
+                    <img src="screenshots/before_index_tall.png" alt="Before Bootstrap Labs View">
+                </div>
+            </div>
+            <div class="compare-col">
+                <div class="col-header after">
+                    <span>After: Bootstrap Cards, Progress Bars &amp; Badges</span>
+                    <span>zaid'sproject_after_boostrap</span>
+                </div>
+                <div class="col-screenshot">
+                    <img src="screenshots/after_index_tall.png" alt="After Bootstrap Labs View">
+                </div>
+            </div>
+        </div>
+
+        <div class="notes-box">
+            <h3>Key Observations:</h3>
+            <ul class="notes-list">
+                <li><strong>Lab Cards:</strong> Implemented via Bootstrap <code>col-md-6 card h-100 shadow-sm border-top border-primary border-4</code>.</li>
+                <li><strong>Status Badges:</strong> Used Bootstrap <code>badge bg-success-subtle text-success border border-success</code> for active lab indicator.</li>
+                <li><strong>System Health:</strong> Converted to Bootstrap <code>progress</code> and <code>progress-bar bg-success</code> components.</li>
+                <li><strong>Quick Actions:</strong> Styled as 4-column responsive cards with colored left borders (<code>border-start border-4</code>).</li>
+            </ul>
+        </div>
+
+        <div class="report-footer">
+            <span>LabTracker Project &bull; MGM College of Engineering, Nanded &bull; CSE Department</span>
+            <span>Page 2 of 6</span>
+        </div>
+    </div>
+
+    
+    <div class="page">
+        <div>
+            <div class="report-header">
+                <div class="report-title-group">
+                    <h1>MGM's College of Engineering, Nanded &bull; Dept. of CSE</h1>
+                    <p>Web Application Development (WAD) &bull; Project Migration Report: Pure CSS vs Bootstrap 5</p>
+                </div>
+                <div class="report-meta">
+                    <strong>Project:</strong> LabTracker System<br>
+                    <strong>Students:</strong> Shaikh Abbu Zaid (311) &amp; Sarvesh Shinde (307) | <strong>Academic Year:</strong> 2025-2026
+                </div>
+            </div>
+
+            <div class="section-bar">
+                <h2>3. Maintenance Page: Issue Registry Table &amp; Logging Form</h2>
+                <span class="section-badge">File: maintenance.html</span>
+            </div>
+        </div>
+
+        <div class="comparison-grid">
+            <div class="compare-col">
+                <div class="col-header before">
+                    <span>Before: Custom Table &amp; Flexbox Form</span>
+                    <span>maintenance.css</span>
+                </div>
+                <div class="col-screenshot">
+                    <img src="screenshots/before_maintenance_tall.png" alt="Before Bootstrap Maintenance">
+                </div>
+            </div>
+            <div class="compare-col">
+                <div class="col-header after">
+                    <span>After: Bootstrap Table &amp; Form Controls</span>
+                    <span>table table-hover + form-control</span>
+                </div>
+                <div class="col-screenshot">
+                    <img src="screenshots/after_maintenance_tall.png" alt="After Bootstrap Maintenance">
+                </div>
+            </div>
+        </div>
+
+        <div class="notes-box">
+            <h3>Key Observations:</h3>
+            <ul class="notes-list">
+                <li><strong>Summary Stats:</strong> 4 colored KPI indicator cards built using Bootstrap grid <code>col-6 col-md-3</code>.</li>
+                <li><strong>Table:</strong> Styled with <code>table table-hover table-striped align-middle</code> and dark header <code>thead class="table-dark"</code>.</li>
+                <li><strong>Dynamic Filters:</strong> Search and select dropdowns styled using Bootstrap <code>input-group-sm</code> and <code>form-select-sm</code>.</li>
+                <li><strong>Form Controls:</strong> Issue submission form uses standard Bootstrap <code>form-label</code>, <code>form-control</code>, and <code>btn-primary</code>.</li>
+            </ul>
+        </div>
+
+        <div class="report-footer">
+            <span>LabTracker Project &bull; MGM College of Engineering, Nanded &bull; CSE Department</span>
+            <span>Page 3 of 6</span>
+        </div>
+    </div>
+
+    
+    <div class="page">
+        <div>
+            <div class="report-header">
+                <div class="report-title-group">
+                    <h1>MGM's College of Engineering, Nanded &bull; Dept. of CSE</h1>
+                    <p>Web Application Development (WAD) &bull; Project Migration Report: Pure CSS vs Bootstrap 5</p>
+                </div>
+                <div class="report-meta">
+                    <strong>Project:</strong> LabTracker System<br>
+                    <strong>Students:</strong> Shaikh Abbu Zaid (311) &amp; Sarvesh Shinde (307) | <strong>Academic Year:</strong> 2025-2026
+                </div>
+            </div>
+
+            <div class="section-bar">
+                <h2>4. About Page: Department Overview &amp; Hardware Specifications</h2>
+                <span class="section-badge">File: about.html</span>
+            </div>
+        </div>
+
+        <div class="comparison-grid">
+            <div class="compare-col">
+                <div class="col-header before">
+                    <span>Before: Custom 3-Column Grid</span>
+                    <span>about.css</span>
+                </div>
+                <div class="col-screenshot">
+                    <img src="screenshots/before_about_tall.png" alt="Before Bootstrap About">
+                </div>
+            </div>
+            <div class="compare-col">
+                <div class="col-header after">
+                    <span>After: Bootstrap Card Grid &amp; Table</span>
+                    <span>row g-4 + col-md-4</span>
+                </div>
+                <div class="col-screenshot">
+                    <img src="screenshots/after_about_tall.png" alt="After Bootstrap About">
+                </div>
+            </div>
+        </div>
+
+        <div class="notes-box">
+            <h3>Key Observations:</h3>
+            <ul class="notes-list">
+                <li><strong>Department Cards:</strong> Overview, Rules, and System Capabilities structured using <code>row g-4</code> and <code>col-md-4</code>.</li>
+                <li><strong>Specs Table:</strong> Migrated to <code>table table-hover table-striped</code> with <code>thead class="table-primary"</code>.</li>
+                <li><strong>OS Badges:</strong> Windows 10 and Ubuntu badges rendered via Bootstrap <code>badge bg-primary</code> and <code>badge bg-warning text-dark</code>.</li>
+                <li><strong>Maintenance Rules:</strong> Formatted cleanly with Bootstrap list utilities and check icons.</li>
+            </ul>
+        </div>
+
+        <div class="report-footer">
+            <span>LabTracker Project &bull; MGM College of Engineering, Nanded &bull; CSE Department</span>
+            <span>Page 4 of 6</span>
+        </div>
+    </div>
+
+    
+    <div class="page">
+        <div>
+            <div class="report-header">
+                <div class="report-title-group">
+                    <h1>MGM's College of Engineering, Nanded &bull; Dept. of CSE</h1>
+                    <p>Web Application Development (WAD) &bull; Project Migration Report: Pure CSS vs Bootstrap 5</p>
+                </div>
+                <div class="report-meta">
+                    <strong>Project:</strong> LabTracker System<br>
+                    <strong>Students:</strong> Shaikh Abbu Zaid (311) &amp; Sarvesh Shinde (307) | <strong>Academic Year:</strong> 2025-2026
+                </div>
+            </div>
+
+            <div class="section-bar">
+                <h2>5. Staff Login Page: Authentication &amp; Form Layout</h2>
+                <span class="section-badge">File: login.html</span>
+            </div>
+        </div>
+
+        <div class="comparison-grid">
+            <div class="compare-col">
+                <div class="col-header before">
+                    <span>Before: Custom CSS Auth Card</span>
+                    <span>login.css</span>
+                </div>
+                <div class="col-screenshot">
+                    <img src="screenshots/before_login.png" alt="Before Bootstrap Login">
+                </div>
+            </div>
+            <div class="compare-col">
+                <div class="col-header after">
+                    <span>After: Bootstrap Centered Card &amp; Input Groups</span>
+                    <span>row justify-content-center + input-group</span>
+                </div>
+                <div class="col-screenshot">
+                    <img src="screenshots/after_login.png" alt="After Bootstrap Login">
+                </div>
+            </div>
+        </div>
+
+        <div class="notes-box">
+            <h3>Key Observations:</h3>
+            <ul class="notes-list">
+                <li><strong>Centering:</strong> Card is centered with Bootstrap <code>container py-5 row justify-content-center col-md-6 col-lg-5</code>.</li>
+                <li><strong>Input Groups:</strong> Form inputs feature prepend icons and eye toggle buttons using standard Bootstrap <code>input-group</code>.</li>
+                <li><strong>Alert Messages:</strong> Validation errors and notices utilize Bootstrap <code>alert alert-danger</code> and <code>alert alert-info</code>.</li>
+                <li><strong>Button:</strong> Full-width login button styled via <code>btn btn-primary w-100 shadow-sm</code>.</li>
+            </ul>
+        </div>
+
+        <div class="report-footer">
+            <span>LabTracker Project &bull; MGM College of Engineering, Nanded &bull; CSE Department</span>
+            <span>Page 5 of 6</span>
+        </div>
+    </div>
+
+    
+    <div class="page">
+        <div>
+            <div class="report-header">
+                <div class="report-title-group">
+                    <h1>MGM's College of Engineering, Nanded &bull; Dept. of CSE</h1>
+                    <p>Web Application Development (WAD) &bull; Project Migration Report: Pure CSS vs Bootstrap 5</p>
+                </div>
+                <div class="report-meta">
+                    <strong>Project:</strong> LabTracker System<br>
+                    <strong>Students:</strong> Shaikh Abbu Zaid (311) &amp; Sarvesh Shinde (307) | <strong>Academic Year:</strong> 2025-2026
+                </div>
+            </div>
+
+            <div class="section-bar">
+                <h2>6. Staff Registration Page &amp; Migration Summary</h2>
+                <span class="section-badge">File: signup.html</span>
+            </div>
+        </div>
+
+        <div class="comparison-grid">
+            <div class="compare-col">
+                <div class="col-header before">
+                    <span>Before: Custom 2-Column Form Row</span>
+                    <span>signup.css</span>
+                </div>
+                <div class="col-screenshot">
+                    <img src="screenshots/before_signup.png" alt="Before Bootstrap Signup">
+                </div>
+            </div>
+            <div class="compare-col">
+                <div class="col-header after">
+                    <span>After: Bootstrap Grid Form &amp; Validation Alerts</span>
+                    <span>row g-3 + form-control</span>
+                </div>
+                <div class="col-screenshot">
+                    <img src="screenshots/after_signup.png" alt="After Bootstrap Signup">
+                </div>
+            </div>
+        </div>
+
+        <div class="notes-box">
+            <h3>Summary &amp; Conclusion:</h3>
+            <ul class="notes-list">
+                <li><strong>Two-Column Form:</strong> Password and confirm password fields aligned using Bootstrap <code>row g-3 mb-3 col-md-6</code>.</li>
+                <li><strong>Responsive Mobile Experience:</strong> All inputs automatically stack cleanly on mobile viewports without custom media queries.</li>
+                <li><strong>Maintenance Reduction:</strong> All custom CSS (over 1,500 lines across 5 files) has been safely commented out.</li>
+                <li><strong>Consistency:</strong> Color schemes, font sizing, padding, and button styles are unified across all 5 pages using Bootstrap 5 defaults.</li>
+            </ul>
+        </div>
+
+        <div class="report-footer">
+            <span>LabTracker Project &bull; MGM College of Engineering, Nanded &bull; CSE Department</span>
+            <span>Page 6 of 6</span>
+        </div>
+    </div>
+
+</body>
+</html>

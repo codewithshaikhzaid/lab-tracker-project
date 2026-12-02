@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centralized Lab Management System - MGM's College of Engineering</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <div class="top">
+                <p>MGM's College of Engineering, Nanded</p>
+                <p>Department of Computer Science & Engineering</p>
+            </div>
+
+            <div class="header-wrap">
+                <div class="header">
+                    <div class="logo">
+                        <div class="logo-box">MGM</div>
+                        <div>
+                            <h2>Centralized Lab Management System</h2>
+                            <p>Academic Year 2025–2026</p>
+                        </div>
+                    </div>
+
+                    <nav>
+                        <a href="index.html" class="active">Labs</a>
+                        <a href="maintenance.html">Maintenance</a>
+                        <a href="about.html">About</a>
+                        <a href="login.html">Login</a>
+                        <a href="signup.html">Signup</a>
+                    </nav>
+                </div>
+            </div>
+        </header>
+
+        <main>
+
+            <section class="page-section hero-section" id="hero-overview">
+                <div class="hero">
+                    <h1>
+                        Centralized Lab<br>
+                        Management System
+                    </h1>
+                    <p>
+                        A single institutional register for tracking laboratory equipment,
+                        scheduling preventive maintenance, managing practical batches, and recording
+                        service history across every departmental laboratory on campus.
+                    </p>
+                    <div class="buttons">
+                        <a href="#laboratories" class="btn">View Laboratories</a>
+                        <a href="maintenance.html" class="btn btn-secondary">Maintenance Registry</a>
+                    </div>
+                </div>
+
+                <div class="stats-row">
+                    <div class="stat-card">
+                        <div class="stat-number">6</div>
+                        <div class="stat-label">Active Laboratories</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">220+</div>
+                        <div class="stat-label">Workstation Terminals</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">99.4%</div>
+                        <div class="stat-label">Hardware Uptime</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">24/7</div>
+                        <div class="stat-label">Server Monitoring</div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="page-section" id="laboratories">
+                <div class="section-header">
+                    <h2>Department Laboratories</h2>
+                    <p>High-performance computing environments tailored for specialized academic curricula</p>
+                </div>
+
+                <div class="labs-grid">
+
+                    <div class="lab-card">
+                        <div>
+                            <div class="lab-card-header">
+                                <div>
+                                    <h3>CSE Lab 1</h3>
+                                    <p style="font-size: 13px; color: #4c5a6d;">Programming & Data Structures</p>
+                                </div>
+                                <span class="lab-room-badge">Room 201</span>
+                            </div>
+                            <div class="lab-card-body">
+                                <p>Configured for fundamental programming in C, C++, Core Java, and algorithmic analysis.</p>
+                                <ul class="spec-list">
+                                    <li><span>Total Systems</span> <strong>40 Systems</strong></li>
+                                    <li><span>Processor</span> <strong>Intel Core i7 12th Gen</strong></li>
+                                    <li><span>RAM & Storage</span> <strong>16GB / 512GB NVMe SSD</strong></li>
+                                    <li><span>Operating System</span> <strong>Ubuntu 22.04 LTS & Win 11</strong></li>
+                                    <li><span>Lab In-Charge</span> <strong>Prof. S. R. Patil</strong></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="lab-card-footer">
+                            <span class="status-indicator"><span class="status-dot"></span> Operational</span>
+                            <a href="maintenance.html" class="btn btn-sm">Report Issue</a>
+                        </div>
+                    </div>
+
+                    <div class="lab-card">
+                        <div>
+                            <div class="lab-card-header">
+                                <div>
+                                    <h3>CSE Lab 2</h3>
+                                    <p style="font-size: 13px; color: #4c5a6d;">Web Technologies & Full Stack</p>
+                                </div>
+                                <span class="lab-room-badge">Room 204</span>
+                            </div>
+                            <div class="lab-card-body">
+                                <p>Dedicated workstation setup for HTML/CSS/JS, Node.js, React, RESTful APIs, and cloud microservices.</p>
+                                <ul class="spec-list">
+                                    <li><span>Total Systems</span> <strong>40 Systems</strong></li>
+                                    <li><span>Processor</span> <strong>Intel Core i7 13th Gen</strong></li>
+                                    <li><span>RAM & Storage</span> <strong>16GB / 1TB NVMe SSD</strong></li>
+                                    <li><span>Operating System</span> <strong>Ubuntu 24.04 / VS Code Dev</strong></li>
+                                    <li><span>Lab In-Charge</span> <strong>Prof. A. K. Sharma</strong></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="lab-card-footer">
+                            <span class="status-indicator"><span class="status-dot"></span> Operational</span>
+                            <a href="maintenance.html" class="btn btn-sm">Report Issue</a>
+                        </div>
+                    </div>
+
+                    <div class="lab-card">
+                        <div>
+                            <div class="lab-card-header">
+                                <div>
+                                    <h3>CSE Lab 3</h3>
+                                    <p style="font-size: 13px; color: #4c5a6d;">Database Management Systems</p>
+                                </div>
+                                <span class="lab-room-badge">Room 302</span>
+                            </div>
+                            <div class="lab-card-body">
+                                <p>Optimized for relational databases, SQL queries, Oracle 19c enterprise, PostgreSQL, and MongoDB clusters.</p>
+                                <ul class="spec-list">
+                                    <li><span>Total Systems</span> <strong>38 Systems</strong></li>
+                                    <li><span>Processor</span> <strong>Intel Core i5 11th Gen</strong></li>
+                                    <li><span>RAM & Storage</span> <strong>16GB / 512GB SSD</strong></li>
+                                    <li><span>Operating System</span> <strong>Red Hat Enterprise Linux</strong></li>
+                                    <li><span>Lab In-Charge</span> <strong>Dr. M. V. Joshi</strong></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="lab-card-footer">
+                            <span class="status-indicator"><span class="status-dot"></span> Operational</span>
+                            <a href="maintenance.html" class="btn btn-sm">Report Issue</a>
+                        </div>
+                    </div>
+
+                    <div class="lab-card">
+                        <div>
+                            <div class="lab-card-header">
+                                <div>
+                                    <h3>CSE Lab 4</h3>
+                                    <p style="font-size: 13px; color: #4c5a6d;">Computer Networks & Security</p>
+                                </div>
+                                <span class="lab-room-badge">Room 305</span>
+                            </div>
+                            <div class="lab-card-body">
+                                <p>Equipped with Cisco 2960 switches, routers, packet analyzers, Wireshark, and network simulation setups.</p>
+                                <ul class="spec-list">
+                                    <li><span>Total Systems</span> <strong>36 Systems</strong></li>
+                                    <li><span>Processor</span> <strong>Intel Core i7 11th Gen</strong></li>
+                                    <li><span>RAM & Storage</span> <strong>16GB / 512GB SSD</strong></li>
+                                    <li><span>Operating System</span> <strong>Kali Linux & Debian</strong></li>
+                                    <li><span>Lab In-Charge</span> <strong>Prof. P. B. Deshmukh</strong></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="lab-card-footer">
+                            <span class="status-indicator"><span class="status-dot"></span> Operational</span>
+                            <a href="maintenance.html" class="btn btn-sm">Report Issue</a>
+                        </div>
+                    </div>
+
+                    <div class="lab-card">
+                        <div>
+                            <div class="lab-card-header">
+                                <div>
+                                    <h3>CSE Lab 5</h3>
+                                    <p style="font-size: 13px; color: #4c5a6d;">AI, Deep Learning & GPU Cluster</p>
+                                </div>
+                                <span class="lab-room-badge">Room 310</span>
+                            </div>
+                            <div class="lab-card-body">
+                                <p>High-end GPU-accelerated terminals for training neural networks, computer vision, and NLP models.</p>
+                                <ul class="spec-list">
+                                    <li><span>Total Systems</span> <strong>32 Systems + 2 Servers</strong></li>
+                                    <li><span>Processor</span> <strong>Intel Core i9 + RTX 4080</strong></li>
+                                    <li><span>RAM & Storage</span> <strong>32GB / 2TB NVMe SSD</strong></li>
+                                    <li><span>Operating System</span> <strong>Ubuntu 22.04 LTS / CUDA 12</strong></li>
+                                    <li><span>Lab In-Charge</span> <strong>Dr. R. N. Kulkarni</strong></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="lab-card-footer">
+                            <span class="status-indicator"><span class="status-dot"></span> Operational</span>
+                            <a href="maintenance.html" class="btn btn-sm">Report Issue</a>
+                        </div>
+                    </div>
+
+                    <div class="lab-card">
+                        <div>
+                            <div class="lab-card-header">
+                                <div>
+                                    <h3>CSE Lab 6</h3>
+                                    <p style="font-size: 13px; color: #4c5a6d;">Project & Open Source Research</p>
+                                </div>
+                                <span class="lab-room-badge">Room 314</span>
+                            </div>
+                            <div class="lab-card-body">
+                                <p>Flexible development workspace for final year capstone engineering projects, IoT breadboards, and robotics.</p>
+                                <ul class="spec-list">
+                                    <li><span>Total Systems</span> <strong>35 Systems</strong></li>
+                                    <li><span>Processor</span> <strong>Intel Core i7 12th Gen</strong></li>
+                                    <li><span>RAM & Storage</span> <strong>16GB / 512GB SSD</strong></li>
+                                    <li><span>Operating System</span> <strong>Dual Boot (Win 11 / Linux)</strong></li>
+                                    <li><span>Lab In-Charge</span> <strong>Prof. K. S. Muley</strong></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="lab-card-footer">
+                            <span class="status-indicator"><span class="status-dot"></span> Operational</span>
+                            <a href="maintenance.html" class="btn btn-sm">Report Issue</a>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="page-section" id="features">
+                <div class="section-header">
+                    <h2>Centralized Platform Modules</h2>
+                    <p>Digitizing laboratory operations, equipment lifespan management, and institutional reporting</p>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <h3>Hardware Inventory Tracking</h3>
+                        <p>Maintain complete life-cycle transparency for every monitor, CPU, GPU, motherboard, peripheral, and patch cable across all laboratories.</p>
+                        <ul class="feature-list">
+                            <li>Unique institutional asset tag barcode identification.</li>
+                            <li>Component warranty expiration & vendor invoice reference.</li>
+                            <li>Real-time tracking of hardware swap records between systems.</li>
+                            <li>Automated depreciation and scrap recommendation reports.</li>
+                        </ul>
+                    </div>
+
+                    <div class="feature-card">
+                        <h3>Automated Preventive Maintenance</h3>
+                        <p>Schedule proactive maintenance tasks to prevent sudden classroom hardware failure and ensure continuous semester operations.</p>
+                        <ul class="feature-list">
+                            <li>Pre-semester system cleaning, thermal paste replacement, and fan checks.</li>
+                            <li>Scheduled Linux kernel patch updates & Windows antivirus definitions.</li>
+                            <li>Periodic network port testing and Gigabit switch loop detection.</li>
+                            <li>UPS battery load testing and voltage surge protection audits.</li>
+                        </ul>
+                    </div>
+
+                    <div class="feature-card">
+                        <h3>Fast Incident & Repair Ticketing</h3>
+                        <p>Empowers students, faculty, and technical staff to flag system malfunctions immediately from inside any laboratory.</p>
+                        <ul class="feature-list">
+                            <li>Single-click problem logging with lab name and PC terminal ID.</li>
+                            <li>Categorization by RAM, Display, Network, OS, or Software crash.</li>
+                            <li>Instant assignment to respective CSE departmental lab technician.</li>
+                            <li>Transparent ticket resolution logs and repair turnaround metrics.</li>
+                        </ul>
+                    </div>
+
+                    <div class="feature-card">
+                        <h3>Batch & Timetable Allocation</h3>
+                        <p>Streamline student seating and software environment requirements for daily university practical exams and lab sessions.</p>
+                        <ul class="feature-list">
+                            <li>Departmental time-table synchronization across all 8 semesters.</li>
+                            <li>Specific OS dual-boot presets automatically configured per subject.</li>
+                            <li>Individual student system log books and terminal assignment records.</li>
+                            <li>Audit-ready compliance reports for university and NBA inspections.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section class="page-section" id="protocols">
+                <div class="section-header">
+                    <h2>Operational Guidelines & Safety Protocols</h2>
+                    <p>Standards followed by students and faculty in all Computer Science laboratories</p>
+                </div>
+
+                <div class="guidelines-grid">
+                    <div class="guideline-card">
+                        <h3>General Lab Etiquette</h3>
+                        <ul>
+                            <li>Carry institutional ID card at all times inside the lab premises.</li>
+                            <li>Maintain quiet discipline; mobile phones must remain on silent mode.</li>
+                            <li>Food, beverages, and water bottles are strictly prohibited at workstation desks.</li>
+                            <li>Students must work only on their allocated terminal number.</li>
+                        </ul>
+                        <p><strong>Note:</strong> Report any loose wiring or physical defects before beginning class.</p>
+                    </div>
+
+                    <div class="guideline-card">
+                        <h3>Hardware Care & Protection</h3>
+                        <ul>
+                            <li>Never force USB connectors or tamper with rear I/O cables.</li>
+                            <li>Do not reposition CPU towers, monitors, or Ethernet patch cables.</li>
+                            <li>Always perform clean operating system shutdowns before departing.</li>
+                            <li>Turn off monitor switches and ensure keyboard/mouse are neatly aligned.</li>
+                        </ul>
+                        <p><strong>Inspection:</strong> Lab assistants verify terminal integrity after each batch.</p>
+                    </div>
+
+                    <div class="guideline-card">
+                        <h3>Electrical & Fire Safety</h3>
+                        <ul>
+                            <li>All labs are connected through dedicated 15kVA online UPS units.</li>
+                            <li>Emergency master electrical shutoff switch is located near Room entry door.</li>
+                            <li>Class C CO2 fire extinguishers installed at both laboratory ends.</li>
+                            <li>In case of smoke or sparks, power off main circuit and alert the technician.</li>
+                        </ul>
+                        <p><strong>Helpline:</strong> Campus Electrical Dept: Ext 104 / CSE Office: Ext 212.</p>
+                    </div>
+                </div>
+
+                <div class="notice-box">
+                    <div>
+                        <h4>Upcoming Scheduled Maintenance Notice</h4>
+                        <p>CSE Lab 3 and Lab 4 will undergo quarterly network switch firmware upgrades on Saturday from 2:00 PM to 6:00 PM.</p>
+                    </div>
+                    <a href="maintenance.html" class="btn btn-secondary">View All Notices</a>
+                </div>
+            </section>
+
+        </main>
+
+        <footer>
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>Centralized Lab Management System</h4>
+                    <p>
+                        Department of Computer Science & Engineering<br>
+                        MGM's College of Engineering, Airport Road, Nanded - 431605, Maharashtra.<br>
+                        Affiliated to Dr. Babasaheb Ambedkar Technological University (DBATU), Lonere.
+                    </p>
+                    <p style="margin-top: 10px;">
+                        Committed to providing high-performance computing infrastructure and disciplined laboratory environments for future engineering professionals.
+                    </p>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Quick Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Laboratories Directory</a></li>
+                        <li><a href="maintenance.html">Maintenance Registry</a></li>
+                        <li><a href="about.html">Department & Lab Info</a></li>
+                        <li><a href="login.html">Portal Login</a></li>
+                        <li><a href="signup.html">Account Registration</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Lab Support Desk</h4>
+                    <p><strong>System Admin Office:</strong> Room 205 (CSE Dept)</p>
+                    <p><strong>Working Hours:</strong> Mon - Sat: 9:00 AM - 5:30 PM</p>
+                    <p><strong>Email:</strong> cselab@mgmcen.ac.in</p>
+                    <p><strong>Intercom:</strong> Ext. 210 / 212</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025–2026 Department of Computer Science & Engineering, MGM's College of Engineering, Nanded. All rights reserved.</p>
+            </div>
+        </footer>
+
+    </div>
+
+</body>
+
+</html>

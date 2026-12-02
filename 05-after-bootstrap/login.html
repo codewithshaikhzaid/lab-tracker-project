@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - LabTracker | MGM College of Engineering, Nanded</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light d-flex flex-column min-vh-100">
+
+    <header class="d-print-none">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom border-primary border-3 shadow-sm py-2">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+                    <img src="mgm-logo.png" alt="MGM College Logo" height="42" class="bg-white rounded p-1">
+                    <div class="d-flex flex-column">
+                        <span class="fw-bold fs-5 lh-1 text-white">LabTracker</span>
+                        <small class="text-secondary" style="font-size: 0.75rem;">MGM's College of Engineering, Nanded - CSE Dept.</small>
+                    </div>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-2">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Labs</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="maintenance.html">Maintenance</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active fw-semibold" href="login.html">Login</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="signup.html">Signup</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="flex-grow-1 d-flex align-items-center py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-6 col-lg-5">
+                    <div class="card border-0 shadow-sm rounded-3">
+                        <div class="card-header bg-white text-center py-4 border-bottom">
+                            <h2 class="h4 fw-bold text-dark mb-1">Staff Login</h2>
+                            <p class="text-secondary small mb-0">Lab Maintainer / Faculty Access</p>
+                        </div>
+
+                        <div class="card-body p-4">
+                            <div id="login-msg"></div>
+
+                            <form id="login-form">
+                                <div class="mb-3">
+                                    <label for="user-input" class="form-label small fw-semibold">Username or Email</label>
+                                    <input type="text" class="form-control" id="user-input" placeholder="e.g. rpatil@mgmcen.ac.in" autocomplete="username">
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="pass-input" class="form-label small fw-semibold">Password</label>
+                                    <div class="input-group">
+                                        <input type="password" class="form-control" id="pass-input" placeholder="Enter your password" autocomplete="current-password">
+                                        <button class="btn btn-outline-secondary btn-sm" type="button" id="toggle-pass">Show</button>
+                                    </div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="role-select" class="form-label small fw-semibold">Your Role</label>
+                                    <select class="form-select" id="role-select">
+                                        <option value="">-- Select Role --</option>
+                                        <option value="Lab Assistant">Lab Assistant / Maintainer</option>
+                                        <option value="Faculty">Faculty Member</option>
+                                        <option value="Admin">HOD / Admin</option>
+                                    </select>
+                                </div>
+
+                                <button type="submit" class="btn btn-primary w-100 shadow-sm mb-3 py-2 fw-semibold">Login</button>
+                            </form>
+
+                            <div class="alert alert-info py-2 small mb-0">
+                                Note: Frontend demo. Any valid input will redirect to maintenance.
+                            </div>
+                        </div>
+
+                        <div class="card-footer bg-light text-center py-3 border-top">
+                            <span class="small text-secondary">
+                                Don't have an account? <a href="signup.html" class="text-primary fw-semibold text-decoration-none">Register here</a>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-4 mt-auto d-print-none">
+        <div class="container">
+            <p class="mb-0 small text-secondary">
+                MGM's College of Engineering, Nanded &bull; CSE Dept. &bull; LabTracker &bull; By Shaikh Abbu Zaid (311) &amp; Sarvesh Shinde (307)
+            </p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        var passInput = document.getElementById('pass-input');
+        var togglePassBtn = document.getElementById('toggle-pass');
+
+        if (togglePassBtn && passInput) {
+            togglePassBtn.addEventListener('click', function () {
+                if (passInput.type === 'password') {
+                    passInput.type = 'text';
+                    togglePassBtn.textContent = 'Hide';
+                } else {
+                    passInput.type = 'password';
+                    togglePassBtn.textContent = 'Show';
+                }
+            });
+        }
+
+        document.getElementById("login-form").addEventListener("submit", function (e) {
+            e.preventDefault();
+            var username = document.getElementById("user-input").value;
+            var password = document.getElementById("pass-input").value;
+            var role = document.getElementById("role-select").value;
+            var msgBox = document.getElementById("login-msg");
+
+            if (username.trim() === "") {
+                msgBox.innerHTML = "<div class='alert alert-danger py-2 small mb-3'>Please enter your username or email.</div>";
+                return;
+            }
+
+            if (password.trim() === "") {
+                msgBox.innerHTML = "<div class='alert alert-danger py-2 small mb-3'>Please enter your password.</div>";
+                return;
+            }
+
+            if (password.length < 6) {
+                msgBox.innerHTML = "<div class='alert alert-danger py-2 small mb-3'>Password must be at least 6 characters.</div>";
+                return;
+            }
+
+            if (role === "") {
+                msgBox.innerHTML = "<div class='alert alert-danger py-2 small mb-3'>Please select your role.</div>";
+                return;
+            }
+
+            msgBox.innerHTML = "<div class='alert alert-success py-2 small mb-3'>Login successful! Redirecting...</div>";
+
+            setTimeout(function () {
+                window.location.href = "maintenance.html";
+            }, 1200);
+        });
+    </script>
+
+</body>
+
+</html>

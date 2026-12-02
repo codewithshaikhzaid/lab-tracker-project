@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Centralized Lab Management System</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <div class="top">
+                <p>MGM's College of Engineering, Nanded</p>
+                <p>Department of Computer Science & Engineering</p>
+            </div>
+
+            <div class="header-wrap">
+                <div class="header">
+                    <div class="logo">
+                        <div class="logo-box">MGM</div>
+                        <div>
+                            <h2>Centralized Lab Management System</h2>
+                            <p>Academic Year 2025–2026</p>
+                        </div>
+                    </div>
+
+                    <nav>
+                        <a href="index.html">Labs</a>
+                        <a href="maintenance.html">Maintenance</a>
+                        <a href="about.html">About</a>
+                        <a href="login.html" class="active">Login</a>
+                        <a href="signup.html">Signup</a>
+                    </nav>
+                </div>
+            </div>
+        </header>
+
+        <main>
+
+            <section class="page-section login-section-hero" id="login-hero">
+
+                <div class="login-welcome-box">
+                    <h1>MGM Lab Portal Authentication</h1>
+                    <p>
+                        Access your departmental laboratory workstation schedules, log maintenance tickets,
+                        monitor lab equipment uptime, and submit batch practical requirements.
+                    </p>
+                    <ul class="login-feature-list">
+                        <li><span class="check-icon">&#10003;</span> Single Sign-On using your official MGM college credentials</li>
+                        <li><span class="check-icon">&#10003;</span> Role-tailored dashboards for students, technicians & faculty</li>
+                        <li><span class="check-icon">&#10003;</span> Direct connection with campus maintenance engineers</li>
+                    </ul>
+                </div>
+
+                <div class="auth-card">
+                    <h2>User Sign In</h2>
+                    <p class="auth-intro">Enter your departmental credentials below</p>
+
+                    <form>
+                        <div class="form-group">
+                            <label for="user-input">PRN / College Email / Username</label>
+                            <input type="text" id="user-input" placeholder="e.g. 2023bcs042 or faculty@mgmcen.ac.in" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="pass-input">Password</label>
+                            <input type="password" id="pass-input" placeholder="Enter secure password" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="role-select">Select Access Role</label>
+                            <select id="role-select">
+                                <option>Student (Practical Sessions & Ticketing)</option>
+                                <option>Lab Assistant (Hardware Logs & Maintenance)</option>
+                                <option>Faculty / Lab In-Charge (Audits & Timetable)</option>
+                                <option>System Administrator (Full Infrastructure Access)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-options">
+                            <label><input type="checkbox"> Remember on this PC</label>
+                            <a href="#">Forgot Password?</a>
+                        </div>
+
+                        <button type="submit" class="btn btn-full">Sign In to Dashboard</button>
+                    </form>
+
+                    <div class="auth-link">
+                        Don't have an institutional account? <a href="signup.html">Register here</a>
+                    </div>
+                </div>
+
+            </section>
+
+            <section class="page-section" id="role-matrix">
+                <div class="section-header">
+                    <h2>Institutional Access Matrix</h2>
+                    <p>Privileges and capabilities granted per user authorization tier</p>
+                </div>
+
+                <div class="roles-grid">
+                    <div class="role-card">
+                        <div>
+                            <h3>Student</h3>
+                            <span class="role-badge">Tier 1 Access</span>
+                            <ul>
+                                <li>View lab timetable and batch practical allocations.</li>
+                                <li>Report hardware/software faults on assigned workstation.</li>
+                                <li>Access shared practical compiler manuals & code repositories.</li>
+                                <li>Track ticket resolution status of reported issues.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="role-card">
+                        <div>
+                            <h3>Lab Assistant</h3>
+                            <span class="role-badge">Tier 2 Access</span>
+                            <ul>
+                                <li>Manage physical PC inventory and asset serial numbers.</li>
+                                <li>Update maintenance ticket status (In Progress, Resolved).</li>
+                                <li>Log spare parts consumption (RAM, SSD, Cables).</li>
+                                <li>Execute weekly and monthly preventive maintenance checklists.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="role-card">
+                        <div>
+                            <h3>Faculty In-Charge</h3>
+                            <span class="role-badge">Tier 3 Access</span>
+                            <ul>
+                                <li>Approve equipment replacement and hardware purchase indents.</li>
+                                <li>Allocate lab slots for semester practicals and seminars.</li>
+                                <li>Inspect lab utilization logs and student attendance.</li>
+                                <li>Generate semester deadstock audit reports for NBA inspection.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="role-card">
+                        <div>
+                            <h3>System Administrator</h3>
+                            <span class="role-badge">Super User</span>
+                            <ul>
+                                <li>Full control over user accounts, roles, and privileges.</li>
+                                <li>Manage vendor AMC contracts and warranty databases.</li>
+                                <li>Configure network VLANs, DHCP servers, and switch settings.</li>
+                                <li>Perform system-wide multicasting of OS images via Clonezilla.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="page-section" id="security-policies">
+                <div class="section-header">
+                    <h2>Workstation Security & Policy Compliance</h2>
+                    <p>Mandatory security rules binding all laboratory workstation sessions</p>
+                </div>
+
+                <div class="security-grid">
+                    <div class="security-card">
+                        <h3>Session Auto-Logout</h3>
+                        <p>Workstation terminals automatically lock after 15 minutes of inactivity to protect student credentials and unsaved code projects.</p>
+                    </div>
+
+                    <div class="security-card">
+                        <h3>Credential Confidentiality</h3>
+                        <p>Never share your student PRN login or portal password. All terminal logins are time-stamped and linked to your individual MAC address.</p>
+                    </div>
+
+                    <div class="security-card">
+                        <h3>Removable Media Scanning</h3>
+                        <p>All external USB drives must be scanned through the departmental endpoint antivirus gateway before reading data in the labs.</p>
+                    </div>
+
+                    <div class="security-card">
+                        <h3>Network Traffic Monitoring</h3>
+                        <p>Departmental gateway filters block unauthorized protocols, torrents, and social media during active practical classroom hours.</p>
+                    </div>
+
+                    <div class="security-card">
+                        <h3>Clean Desk & Terminal Shutdown</h3>
+                        <p>Always execute clean OS shutdown and push your chair in after practical batch completion. Leaving systems running unattended is prohibited.</p>
+                    </div>
+
+                    <div class="security-card">
+                        <h3>Software Integrity Rule</h3>
+                        <p>Installation of unlicensed software, games, or modifying BIOS setup without technician written permission is strictly penalized.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="page-section" id="login-faq">
+                <div class="section-header">
+                    <h2>Authentication FAQ & Support</h2>
+                    <p>Common questions regarding student PRN credentials and account authorizations</p>
+                </div>
+
+                <div class="faq-grid">
+                    <div class="faq-card">
+                        <h4>Q: How do I reset my forgotten password?</h4>
+                        <p>Click on the "Forgot Password" link above or visit the CSE System Admin Desk in Room 205 with your valid student college ID card for an instant PIN reset.</p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h4>Q: Can I use my MGM Lab login from my personal laptop?</h4>
+                        <p>Yes, the Centralized Lab Management portal is accessible via the campus MGM-Student Wi-Fi network and internal LAN.</p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h4>Q: My account role is showing Student instead of Lab Assistant. How to fix?</h4>
+                        <p>Your institutional role must be validated by the Head of Department. Request your Faculty Lab Coordinator to update your role on the admin roster.</p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h4>Q: What should I do if my workstation terminal freezes?</h4>
+                        <p>Do not pull the power cord. Notify the floor lab attendant immediately or submit a maintenance ticket using a peer terminal or mobile browser.</p>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer>
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>Centralized Lab Management System</h4>
+                    <p>
+                        Department of Computer Science & Engineering<br>
+                        MGM's College of Engineering, Airport Road, Nanded - 431605, Maharashtra.<br>
+                        Affiliated to Dr. Babasaheb Ambedkar Technological University (DBATU), Lonere.
+                    </p>
+                    <p style="margin-top: 10px;">
+                        Committed to providing high-performance computing infrastructure and disciplined laboratory environments for future engineering professionals.
+                    </p>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Quick Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Laboratories Directory</a></li>
+                        <li><a href="maintenance.html">Maintenance Registry</a></li>
+                        <li><a href="about.html">Department & Lab Info</a></li>
+                        <li><a href="login.html">Portal Login</a></li>
+                        <li><a href="signup.html">Account Registration</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Lab Support Desk</h4>
+                    <p><strong>System Admin Office:</strong> Room 205 (CSE Dept)</p>
+                    <p><strong>Working Hours:</strong> Mon - Sat: 9:00 AM - 5:30 PM</p>
+                    <p><strong>Email:</strong> cselab@mgmcen.ac.in</p>
+                    <p><strong>Intercom:</strong> Ext. 210 / 212</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025–2026 Department of Computer Science & Engineering, MGM's College of Engineering, Nanded. All rights reserved.</p>
+            </div>
+        </footer>
+
+    </div>
+
+</body>
+
+</html>
